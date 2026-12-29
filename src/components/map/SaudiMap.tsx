@@ -63,6 +63,52 @@ export function SaudiMap({ locale, interactive = true, ambient = false, onSelect
   const suppressClickRef = useRef(false);
 
   const [isZoomed, setIsZoomed] = useState(false);
+  const [isFullscreen, setIsFullscreen] = useState(false);
+  const [canFullscreen, setCanFullscreen] = useState(false);
+
+  useEffect(() => {
+    const doc = document as Document & {
+      webkitFullscreenElement?: Element | null;
+      webkitExitFullscreen?: () => Promise<void> | void;
+    };
+    const root = document.documentElement as HTMLElement & {
+      webkitRequestFullscreen?: () => Promise<void> | void;
+    };
+    setCanFullscreen(Boolean(root.requestFullscreen || root.webkitRequestFullscreen));
+
+    const syncFullscreen = () => {
+      setIsFullscreen(Boolean(doc.fullscreenElement || doc.webkitFullscreenElement));
+    };
+    syncFullscreen();
+    document.addEventListener('fullscreenchange', syncFullscreen);
+    document.addEventListener('webkitfullscreenchange', syncFullscreen);
+    return () => {
+      document.removeEventListener('fullscreenchange', syncFullscreen);
+      document.removeEventListener('webkitfullscreenchange', syncFullscreen);
+    };
+  }, []);
+
+  function toggleFullscreen() {
+    const doc = document as Document & {
+      webkitFullscreenElement?: Element | null;
+      webkitExitFullscreen?: () => Promise<void> | void;
+    };
+    const root = document.documentElement as HTMLElement & {
+      webkitRequestFullscreen?: () => Promise<void> | void;
+    };
+    const active = Boolean(doc.fullscreenElement || doc.webkitFullscreenElement);
+    try {
+      if (active) {
+        if (doc.exitFullscreen) void doc.exitFullscreen();
+        else if (doc.webkitExitFullscreen) void doc.webkitExitFullscreen();
+      } else {
+        if (root.requestFullscreen) void root.requestFullscreen();
+        else if (root.webkitRequestFullscreen) void root.webkitRequestFullscreen();
+      }
+    } catch {
+      // Ignore if browser blocks fullscreen gesture
+    }
+  }
 
   function clamp(x: number, y: number, scale: number) {
     const s = Math.min(MAX_SCALE, Math.max(MIN_SCALE, scale));
@@ -455,10 +501,10 @@ export function SaudiMap({ locale, interactive = true, ambient = false, onSelect
         {mapVisual}
       </div>
 
-      {/* High-Contrast Tactile Zoom & Reset Floating Pill with Crisp Shadow */}
+      {/* High-Contrast Tactile Zoom, Reset & Fullscreen Pill — positioned Bottom-Left to keep Jazan unobstructed */}
       <div
         data-map-control="true"
-        class="absolute bottom-7 left-[34%] -translate-x-1/2 z-30 flex items-center gap-3 px-4 py-2.5 rounded-full bg-elevated border-2 border-burgundy/25 shadow-[0_12px_32px_rgba(91,53,8,0.24)]"
+        class="absolute bottom-6 left-6 lg:bottom-8 lg:left-8 z-30 flex items-center gap-2.5 px-4 py-2.5 rounded-full bg-elevated border-2 border-burgundy/25 shadow-[0_12px_32px_rgba(91,53,8,0.24)]"
         dir="ltr"
       >
         <button
@@ -497,6 +543,29 @@ export function SaudiMap({ locale, interactive = true, ambient = false, onSelect
           </svg>
           <span>إعادة الضبط</span>
         </button>
+        {canFullscreen && (
+          <button
+            type="button"
+            onClick={toggleFullscreen}
+            aria-label={isFullscreen ? 'خروج من ملء الشاشة' : 'ملء الشاشة'}
+            title={isFullscreen ? 'خروج من ملء الشاشة' : 'ملء الشاشة'}
+            class={`kiosk-press w-12 h-12 rounded-full flex items-center justify-center cursor-pointer ${
+              isFullscreen
+                ? 'bg-dark text-ink-inverse'
+                : 'bg-canvas text-dark border border-dark/30'
+            }`}
+          >
+            {isFullscreen ? (
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M8 3v5H3M16 3v5h5M8 21v-5H3M16 21v-5h5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            ) : (
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            )}
+          </button>
+        )}
         <span class="h-6 w-px bg-tinted mx-1" aria-hidden="true" />
         <span class="text-dark font-bold text-base leading-none pe-2 whitespace-nowrap flex items-center" dir="rtl">
           انقر على أي منطقة للاستكشاف
