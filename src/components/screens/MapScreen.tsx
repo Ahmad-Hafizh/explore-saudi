@@ -23,10 +23,10 @@ export function MapScreen({ locale }: Props) {
       {/* Smooth right-edge fade blending the zoomed map into Tent Ivory canvas */}
       <div
         aria-hidden="true"
-        class="pointer-events-none absolute inset-y-0 right-0 w-[46%] z-10"
+        class="pointer-events-none absolute inset-y-0 right-0 w-[36%] z-10"
         style={{
           background:
-            'linear-gradient(to left, #FEF9E6 0%, #FEF9E6 50%, rgba(254, 249, 230, 0.88) 68%, rgba(254, 249, 230, 0) 100%)',
+            'linear-gradient(to left, #FEF9E6 0%, #FEF9E6 58%, rgba(254, 249, 230, 0.86) 76%, rgba(254, 249, 230, 0) 100%)',
         }}
       />
 
@@ -46,8 +46,8 @@ export function MapScreen({ locale }: Props) {
         class="pointer-events-none select-none absolute bottom-1 inset-x-0 w-full h-[108px] lg:h-[132px] object-cover object-center z-[15]"
       />
 
-      {/* Right (RTL start) Floating Editorial Column (leaves room for vertical right-edge map controls) */}
-      <div class="pointer-events-none absolute inset-y-0 right-0 z-20 w-[40%] min-w-[420px] max-w-[700px] flex flex-col justify-between pr-24 lg:pr-28 pl-10 lg:pl-14 py-14 lg:py-16">
+      {/* Right (RTL start) Floating Editorial Column */}
+      <div class="pointer-events-none absolute inset-y-0 right-0 z-20 w-[31%] min-w-[340px] max-w-[540px] flex flex-col justify-between px-10 py-14 lg:px-12 lg:py-16">
         <div class="flex flex-col gap-3 pt-4">
           <h1
             class="text-burgundy font-bold leading-[0.75] tracking-normal"
