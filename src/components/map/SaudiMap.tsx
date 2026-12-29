@@ -372,7 +372,7 @@ export function SaudiMap({ locale, interactive = true, ambient = false, onSelect
       </g>
     </svg>
   ) : (
-    <div class="relative h-full max-w-full aspect-[1000/824] [container-type:size]">
+    <div class="relative [container-type:size] w-[min(100cqw,calc(100cqh*1000/824))] h-[min(100cqh,calc(100cqw*824/1000))] shrink-0">
       {/* Pure Vector Inline SVG: 13 Burgundy Regions + Vector Sadu Patterns + Crisp White Outlines */}
       <svg
         viewBox={SAUDI_VIEWBOX}
@@ -496,14 +496,16 @@ export function SaudiMap({ locale, interactive = true, ambient = false, onSelect
       <div
         ref={stageRef}
         style={{ transformOrigin: '0 0' }}
-        class="w-full h-full flex items-center justify-start pl-2 pr-[39%] py-4 lg:pl-4 lg:pr-[39%] lg:py-5"
+        class="w-full h-full pl-3 pr-[38%] pt-12 pb-3 lg:pl-5 lg:pr-[38%] lg:pt-14 lg:pb-4"
       >
-        {mapVisual}
+        <div class="w-full h-full flex items-center justify-start [container-type:size]">
+          {mapVisual}
+        </div>
       </div>
 
-      {/* Dedicated Full-Height Vertical Controls Column — Centered Vertically Between Map & Right Editorial Column */}
+      {/* Dedicated Full-Height Vertical Controls Column — Positioned Low to Align with Reach Zone */}
       <div
-        class="pointer-events-none absolute inset-y-0 right-[30%] w-20 lg:w-24 z-30 flex items-center justify-center"
+        class="pointer-events-none absolute inset-y-0 right-[30%] w-20 lg:w-24 z-30 flex items-end justify-center pb-14 lg:pb-16"
         dir="ltr"
       >
         <div
