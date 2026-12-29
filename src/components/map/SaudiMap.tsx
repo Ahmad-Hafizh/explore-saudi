@@ -510,14 +510,14 @@ export function SaudiMap({ locale, interactive = true, ambient = false, onSelect
       >
         <div
           data-map-control="true"
-          class="pointer-events-auto flex flex-row items-center gap-2.5 p-2.5 rounded-full bg-elevated border-2 border-burgundy/25 shadow-[0_12px_32px_rgba(91,53,8,0.22)]"
+          class="pointer-events-auto flex flex-row items-center gap-2.5 p-2.5 rounded-full bg-elevated border-2 border-dark/20 shadow-[0_12px_32px_rgba(91,53,8,0.18)]"
         >
         <button
           type="button"
           onClick={() => zoomAt(1.35, undefined, undefined, true)}
           aria-label="تكبير الخريطة"
           title="تكبير الخريطة"
-          class="kiosk-press w-12 h-12 rounded-full bg-burgundy text-ink-inverse flex items-center justify-center cursor-pointer"
+          class="kiosk-press w-12 h-12 rounded-full bg-canvas text-dark border border-dark/25 hover:bg-burgundy hover:text-ink-inverse hover:border-burgundy active:bg-burgundy active:text-ink-inverse transition-colors duration-150 flex items-center justify-center cursor-pointer"
         >
           <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
             <path d="M10 4V16M4 10H16" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" />
@@ -528,7 +528,7 @@ export function SaudiMap({ locale, interactive = true, ambient = false, onSelect
           onClick={() => zoomAt(0.74, undefined, undefined, true)}
           aria-label="تصغير الخريطة"
           title="تصغير الخريطة"
-          class="kiosk-press w-12 h-12 rounded-full bg-burgundy text-ink-inverse flex items-center justify-center cursor-pointer"
+          class="kiosk-press w-12 h-12 rounded-full bg-canvas text-dark border border-dark/25 hover:bg-burgundy hover:text-ink-inverse hover:border-burgundy active:bg-burgundy active:text-ink-inverse transition-colors duration-150 flex items-center justify-center cursor-pointer"
         >
           <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
             <path d="M4 10H16" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" />
@@ -539,10 +539,10 @@ export function SaudiMap({ locale, interactive = true, ambient = false, onSelect
           onClick={resetView}
           aria-label="إعادة ضبط الخريطة"
           title="إعادة ضبط الخريطة"
-          class={`kiosk-press w-12 h-12 rounded-full flex items-center justify-center cursor-pointer ${
+          class={`kiosk-press w-12 h-12 rounded-full transition-colors duration-150 flex items-center justify-center cursor-pointer ${
             isZoomed
-              ? 'bg-dark text-ink-inverse'
-              : 'bg-canvas text-dark border border-dark/30'
+              ? 'bg-burgundy text-ink-inverse border border-burgundy'
+              : 'bg-canvas text-dark border border-dark/25 hover:bg-burgundy hover:text-ink-inverse hover:border-burgundy'
           }`}
         >
           <svg width="19" height="19" viewBox="0 0 24 24" fill="none" aria-hidden="true">
@@ -556,10 +556,10 @@ export function SaudiMap({ locale, interactive = true, ambient = false, onSelect
             onClick={toggleFullscreen}
             aria-label={isFullscreen ? 'خروج من ملء الشاشة' : 'ملء الشاشة'}
             title={isFullscreen ? 'خروج من ملء الشاشة' : 'ملء الشاشة'}
-            class={`kiosk-press w-12 h-12 rounded-full flex items-center justify-center cursor-pointer ${
+            class={`kiosk-press w-12 h-12 rounded-full transition-colors duration-150 flex items-center justify-center cursor-pointer ${
               isFullscreen
-                ? 'bg-dark text-ink-inverse'
-                : 'bg-canvas text-dark border border-dark/30'
+                ? 'bg-dark text-ink-inverse border border-dark'
+                : 'bg-canvas text-dark border border-dark/25 hover:bg-burgundy hover:text-ink-inverse hover:border-burgundy'
             }`}
           >
             {isFullscreen ? (
