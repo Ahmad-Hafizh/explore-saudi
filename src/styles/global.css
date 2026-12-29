@@ -23,7 +23,7 @@
 }
 
 @theme {
-  /* Core Surfaces & Ink — Burgundy & Desert Gold */
+  /* Core Surfaces & Ink: Burgundy & Desert Gold */
   --color-canvas: #FEF9E6;
   --color-elevated: #FFFDF5;
   --color-tinted: #D6CFB3;
@@ -45,11 +45,11 @@
   --color-ochre: #D39D55;
   --color-sage: #8DAD73;
 
-  /* Typography — Official Founding Day Harir */
+  /* Typography: Official Founding Day Harir */
   --font-display: "Harir", system-ui, sans-serif;
   --font-body: "Harir", system-ui, sans-serif;
 
-  /* Motion Grammar — GPU Compositor Only (pure ease-out) */
+  /* Motion Grammar: GPU Compositor Only (pure ease-out) */
   --ease-kiosk: ease-out;
   --duration-instant: 100ms;
   --duration-fast: 180ms;

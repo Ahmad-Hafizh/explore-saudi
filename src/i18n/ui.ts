@@ -39,7 +39,7 @@ export const UI = {
   },
   en: {
     foundingTitle: 'Saudi Founding Day',
-    foundingSubtitle: 'Explore all 13 regions of the Kingdom — their history, present, culture, and landmarks',
+    foundingSubtitle: 'Explore all 13 regions of the Kingdom: their history, present, culture, and landmarks',
     chooseLang: 'Choose Language  •  اختر اللغة',
     mapTitleLine1: 'Discover',
     mapTitleLine2: 'The Kingdom',

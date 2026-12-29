@@ -63,7 +63,7 @@ export interface RegionMeta {
 
 /** Lightweight master index (~1.5KB) loaded synchronously for the Map & Rail */
 export const REGION_META: Record<string, RegionMeta> = {
-  SA01: { id: 'SA01', slug: 'riyadh', name: 'الرياض', joinedYear: '١٧٢٧م — ١٩٠٢م', nextRegionId: 'SA02', cardImage: '/images/regions/riyadh/tour_masmak_real.webp' },
+  SA01: { id: 'SA01', slug: 'riyadh', name: 'الرياض', joinedYear: '١٧٢٧م - ١٩٠٢م', nextRegionId: 'SA02', cardImage: '/images/regions/riyadh/tour_masmak_real.webp' },
   SA02: { id: 'SA02', slug: 'makkah', name: 'مكة المكرمة', joinedYear: '١٩٢٤م (١٣٤٣هـ)', nextRegionId: 'SA03', cardImage: '/images/regions/makkah/kaabah_1.webp' },
   SA03: { id: 'SA03', slug: 'madinah', name: 'المدينة المنورة', joinedYear: '١٩٢٥م (١٣٤٤هـ)', nextRegionId: 'SA04', cardImage: '/images/regions/madinah/pres_nabawi.webp' },
   SA04: { id: 'SA04', slug: 'eastern', name: 'المنطقة الشرقية', joinedYear: '١٩١٣م (١٣٣١هـ)', nextRegionId: 'SA05', cardImage: '/images/regions/eastern/u_ithra_3.webp' },

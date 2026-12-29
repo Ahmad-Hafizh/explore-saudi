@@ -215,7 +215,7 @@ export function FoundingDayScreen({ locale }: Props) {
             })}
           </div>
 
-          {/* End-of-Timeline Quiz CTA — evenly spaced between final milestone and bottom map button */}
+          {/* End-of-Timeline Quiz CTA: evenly spaced between final milestone and bottom map button */}
           <div class="pr-10 pt-14 flex items-center justify-start">
             <button
               type="button"
@@ -252,7 +252,7 @@ export function FoundingDayScreen({ locale }: Props) {
 
       {/* LEFT COLUMN (RTL End): Unified Canvas + Centered Archival Photo */}
       <aside class="relative z-10 w-[46%] h-full flex flex-col justify-center px-10 lg:px-14 py-10 shrink-0">
-        {/* Centered Archival Photo Frame — Woven Sadu Tapestry Border + Stacked GPU Crossfade */}
+        {/* Centered Archival Photo Frame: Woven Sadu Tapestry Border + Stacked GPU Crossfade */}
         <div class="w-full h-full flex items-center justify-center min-h-0">
           <SaduTapestryFrame class="w-full h-full max-h-[680px]">
             {events.map((ev, idx) => {

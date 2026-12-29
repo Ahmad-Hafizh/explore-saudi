@@ -44,7 +44,7 @@ export function SaudiMap({ locale, interactive = true, ambient = false, onSelect
   const containerRef = useRef<HTMLDivElement>(null);
   const stageRef = useRef<HTMLDivElement>(null);
 
-  // Transform state (top-left origin in LTR px): updated directly on DOM via rAF — zero re-renders during gestures
+  // Transform state (top-left origin in LTR px): updated directly on DOM via rAF, zero re-renders during gestures
   const tfRef = useRef({ x: 0, y: 0, scale: 1 });
   const rafRef = useRef<number | null>(null);
   const settleTimerRef = useRef<number | null>(null);
@@ -226,7 +226,7 @@ export function SaudiMap({ locale, interactive = true, ambient = false, onSelect
         return;
       }
 
-      // Trackpad 2-finger pan (only when zoomed in) — apply every delta 1:1 on rAF
+      // Trackpad 2-finger pan (only when zoomed in): apply every delta 1:1 on rAF
       if (tfRef.current.scale <= 1.001) return;
       const cur = tfRef.current;
       scheduleTransform(cur.x - e.deltaX, cur.y - e.deltaY, cur.scale, false);

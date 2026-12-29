@@ -115,7 +115,7 @@ export function QuizScreen({ locale }: Props) {
           <div class="relative w-full max-w-[540px] aspect-[16/10] rounded-3xl overflow-hidden border-2 border-burgundy/20 shadow-[0_18px_46px_rgba(91,53,8,0.16)] bg-burgundy-deep">
             <img
               src="/images/regions/riyadh/city_diriyah_turaif.webp"
-              alt="حي الطريف في الدرعية التاريخية — مهد يوم التأسيس"
+              alt="حي الطريف في الدرعية التاريخية، مهد يوم التأسيس"
               decoding="async"
               class="w-full h-full object-cover block"
             />
@@ -193,7 +193,7 @@ export function QuizScreen({ locale }: Props) {
               {currentQ.question}
             </h1>
 
-            {/* 4 Answer Choices (Neutral selection — no right/wrong reveal until the end) */}
+            {/* 4 Answer Choices (Neutral selection, no right/wrong reveal until the end) */}
             <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
               {currentQ.options.map((optText, idx) => {
                 const isPicked = pickedForCurrent === idx;
