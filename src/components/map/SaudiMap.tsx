@@ -496,7 +496,7 @@ export function SaudiMap({ locale, interactive = true, ambient = false, onSelect
       <div
         ref={stageRef}
         style={{ transformOrigin: '0 0' }}
-        class="w-full h-full px-4 pt-52 pb-28 lg:pl-8 lg:pr-[27%] lg:pt-10 lg:pb-4 xl:pl-14 xl:pr-[25%] xl:pt-14 xl:pb-5"
+        class="w-full h-full px-2 pt-44 pb-24 lg:pl-4 lg:pr-[23%] lg:pt-6 lg:pb-2 xl:pl-6 xl:pr-[22%] xl:pt-8 xl:pb-2"
       >
         <div class="w-full h-full flex items-center justify-center [container-type:size]">
           {mapVisual}
