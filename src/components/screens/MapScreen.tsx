@@ -51,7 +51,7 @@ export function MapScreen({ locale }: Props) {
         <div class="flex flex-col gap-2 xl:gap-3 pt-2 lg:pt-3 max-w-[360px] lg:max-w-none">
           <h1
             class="text-burgundy font-bold leading-[0.75] tracking-normal"
-            style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(3.1rem, min(7.6vw, 10.5vh), 9rem)' }}
+            style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(3.8rem, 8.2vw, 9.5rem)' }}
           >
             <span class="block whitespace-nowrap">{ui.mapTitleLine1}</span>
             <span class="block whitespace-nowrap">{ui.mapTitleLine2}</span>
