@@ -245,8 +245,8 @@ export function RegionDetailScreen({ locale, regionId, activeTab }: Props) {
   const tourismPlaces = (content?.tourism ?? []).slice(0, 6);
 
   return (
-    <section class="kiosk-enter w-full h-full bg-burgundy flex flex-row items-stretch overflow-hidden">
-      {/* Far-Right Sticky Burgundy 3D-Icon Sidebar */}
+    <section class="kiosk-enter w-full h-full bg-burgundy flex flex-col lg:flex-row items-stretch overflow-hidden">
+      {/* Far-Right Sticky Burgundy 3D-Icon Sidebar (Top Nav on iPad Portrait <lg) */}
       <RegionRail
         locale={locale}
         regionId={regionId}
@@ -255,17 +255,17 @@ export function RegionDetailScreen({ locale, regionId, activeTab }: Props) {
       />
 
       {/* Left Continuous Editorial One-Pager Scroll Canvas + Right-Middle Up/Down Controls */}
-      <div class="relative flex-1 h-full min-w-0">
+      <div class="relative flex-1 h-full min-w-0 min-h-0">
         {/* Pinned Up / Down Scroll Controls on Right-Middle of Story Pane */}
-        <div class="absolute right-4 lg:right-5 top-1/2 -translate-y-1/2 z-20 flex flex-col items-center gap-3">
+        <div class="absolute right-3 lg:right-4 xl:right-5 top-1/2 -translate-y-1/2 z-20 flex flex-col items-center gap-2.5 lg:gap-3">
           <button
             type="button"
             aria-label="التمرير لأعلى"
             disabled={!canScrollUp}
             onClick={() => handleScrollStep(-1)}
-            class="kiosk-press w-[54px] h-[54px] rounded-full bg-burgundy-deep/90 border-2 border-gold/50 text-gold flex items-center justify-center cursor-pointer shadow-[0_8px_22px_rgba(35,3,16,0.35)] disabled:opacity-25 disabled:cursor-default"
+            class="kiosk-press w-11 h-11 lg:w-12 lg:h-12 xl:w-[54px] xl:h-[54px] rounded-full bg-burgundy-deep/90 border-2 border-gold/50 text-gold flex items-center justify-center cursor-pointer shadow-[0_8px_22px_rgba(35,3,16,0.35)] disabled:opacity-25 disabled:cursor-default"
           >
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
               <path d="M18 15l-6-6-6 6" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
             </svg>
           </button>
@@ -274,9 +274,9 @@ export function RegionDetailScreen({ locale, regionId, activeTab }: Props) {
             aria-label="التمرير لأسفل"
             disabled={!canScrollDown}
             onClick={() => handleScrollStep(1)}
-            class="kiosk-press w-[54px] h-[54px] rounded-full bg-gold text-burgundy flex items-center justify-center cursor-pointer shadow-[0_8px_22px_rgba(35,3,16,0.35)] disabled:opacity-25 disabled:cursor-default"
+            class="kiosk-press w-11 h-11 lg:w-12 lg:h-12 xl:w-[54px] xl:h-[54px] rounded-full bg-gold text-burgundy flex items-center justify-center cursor-pointer shadow-[0_8px_22px_rgba(35,3,16,0.35)] disabled:opacity-25 disabled:cursor-default"
           >
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
               <path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
             </svg>
           </button>
@@ -292,10 +292,10 @@ export function RegionDetailScreen({ locale, regionId, activeTab }: Props) {
             alt=""
             aria-hidden="true"
             draggable={false}
-            class="pointer-events-none select-none w-full h-[88px] lg:h-[112px] object-cover object-center block"
+            class="pointer-events-none select-none w-full h-[64px] md:h-[80px] xl:h-[112px] object-cover object-center block"
           />
 
-          <div class="max-w-[1440px] mx-auto pr-22 lg:pr-24 pl-10 lg:pl-16 pt-6 pb-16 flex flex-col gap-20">
+          <div class="max-w-[1440px] mx-auto pr-16 md:pr-20 xl:pr-24 pl-6 md:pl-10 xl:pl-16 pt-4 xl:pt-6 pb-14 xl:pb-16 flex flex-col gap-14 xl:gap-20">
           {!content ? (
             <div class="py-24 text-center text-ink-inverse/75 text-2xl font-bold">
               جاري تحميل محتوى {meta.name}...

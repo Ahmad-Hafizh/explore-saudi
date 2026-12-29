@@ -78,28 +78,28 @@ export function FoundingDayScreen({ locale }: Props) {
   }
 
   return (
-    <section class="kiosk-enter relative w-full h-full bg-canvas flex flex-row items-stretch overflow-hidden">
+    <section class="kiosk-enter relative w-full h-full bg-canvas flex flex-col-reverse lg:flex-row items-stretch overflow-hidden">
       {/* Subtle Founding Day Top & Bottom Decorative Strips across the unified canvas */}
       <img
         src="/images/ui/icon-strip-top-burgundy.webp"
         alt=""
         aria-hidden="true"
         draggable={false}
-        class="pointer-events-none select-none absolute top-2 inset-x-0 w-full h-[88px] object-cover object-center opacity-50 z-0"
+        class="pointer-events-none select-none absolute top-2 inset-x-0 w-full h-[64px] xl:h-[88px] object-cover object-center opacity-50 z-0"
       />
       <img
         src="/images/ui/icon-strip-bottom-burgundy.webp"
         alt=""
         aria-hidden="true"
         draggable={false}
-        class="pointer-events-none select-none absolute bottom-1 inset-x-0 w-full h-[96px] object-cover object-center opacity-50 z-0"
+        class="pointer-events-none select-none absolute bottom-1 inset-x-0 w-full h-[72px] xl:h-[96px] object-cover object-center opacity-50 z-0"
       />
 
-      {/* RIGHT COLUMN (RTL Start): Pinned Year Counter + Scrollable Title & Open Editorial Timeline */}
-      <div class="relative z-10 w-[54%] h-full min-w-0">
+      {/* RIGHT COLUMN (Bottom on iPad Portrait <lg, Right on lg+): Pinned Year + Scrollable Title & Timeline */}
+      <div class="relative z-10 w-full lg:w-[54%] flex-1 lg:h-full min-w-0 min-h-0">
         {/* Pinned Active Year Counter on the Right (appears only once scrolled) */}
         <div
-          class={`pointer-events-none absolute top-0 inset-x-0 z-20 pr-24 lg:pr-28 pl-10 lg:pl-14 pt-8 pb-10 flex items-baseline gap-3 transition-all duration-300 ease-out ${
+          class={`pointer-events-none absolute top-0 inset-x-0 z-20 pr-18 md:pr-22 xl:pr-28 pl-6 md:pl-10 xl:pl-14 pt-4 lg:pt-7 pb-8 flex items-baseline gap-3 transition-all duration-300 ease-out ${
             isScrolled ? 'opacity-100 translate-y-0' : 'opacity-0 -translate-y-2'
           }`}
           style={{
@@ -109,25 +109,25 @@ export function FoundingDayScreen({ locale }: Props) {
         >
           <span
             class="text-burgundy font-bold leading-none transition-all duration-300"
-            style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(2.6rem, 4vw, 4.4rem)' }}
+            style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(2rem, 3.6vw, 4.2rem)' }}
           >
             {activeEvent.hijriYear}
           </span>
-          <span class="text-lg lg:text-xl text-dark/70 font-bold">
+          <span class="text-base lg:text-lg xl:text-xl text-dark/70 font-bold">
             {activeEvent.year}
           </span>
         </div>
 
         {/* Floating Up / Down Buttons on the Very Right, Vertically Centered */}
-        <div class="absolute right-4 lg:right-6 top-1/2 -translate-y-1/2 z-30 flex flex-col items-center gap-3">
+        <div class="absolute right-3 lg:right-4 xl:right-6 top-1/2 -translate-y-1/2 z-30 flex flex-col items-center gap-2.5 lg:gap-3">
           <button
             type="button"
             aria-label="المحطة السابقة"
             disabled={activeIndex === 0}
             onClick={() => scrollToEvent(Math.max(0, activeIndex - 1))}
-            class="kiosk-press w-[56px] h-[56px] rounded-full bg-elevated border-2 border-burgundy/40 text-burgundy flex items-center justify-center cursor-pointer shadow-[0_6px_16px_rgba(91,53,8,0.14)] disabled:opacity-30 disabled:cursor-default"
+            class="kiosk-press w-11 h-11 lg:w-12 lg:h-12 xl:w-[56px] xl:h-[56px] rounded-full bg-elevated border-2 border-burgundy/40 text-burgundy flex items-center justify-center cursor-pointer shadow-[0_6px_16px_rgba(91,53,8,0.14)] disabled:opacity-30 disabled:cursor-default"
           >
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
               <path d="M18 15l-6-6-6 6" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
             </svg>
           </button>
@@ -136,9 +136,9 @@ export function FoundingDayScreen({ locale }: Props) {
             aria-label="المحطة التالية"
             disabled={activeIndex === events.length - 1}
             onClick={() => scrollToEvent(Math.min(events.length - 1, activeIndex + 1))}
-            class="kiosk-press w-[56px] h-[56px] rounded-full bg-burgundy text-ink-inverse flex items-center justify-center cursor-pointer shadow-[0_6px_18px_rgba(120,13,57,0.26)] disabled:opacity-30 disabled:cursor-default"
+            class="kiosk-press w-11 h-11 lg:w-12 lg:h-12 xl:w-[56px] xl:h-[56px] rounded-full bg-burgundy text-ink-inverse flex items-center justify-center cursor-pointer shadow-[0_6px_18px_rgba(120,13,57,0.26)] disabled:opacity-30 disabled:cursor-default"
           >
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
               <path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
             </svg>
           </button>
@@ -147,13 +147,13 @@ export function FoundingDayScreen({ locale }: Props) {
         {/* Scrollable Title + Fade-to-Clear Vertical Timeline (No Scrollbar) */}
         <div
           ref={listRef}
-          class="no-scrollbar w-full h-full overflow-y-auto pr-24 lg:pr-28 pl-10 lg:pl-14 pt-14 lg:pt-16 pb-[148px] scroll-smooth"
+          class="no-scrollbar w-full h-full overflow-y-auto pr-18 md:pr-22 xl:pr-28 pl-6 md:pl-10 xl:pl-14 pt-8 lg:pt-12 xl:pt-16 pb-[136px] xl:pb-[148px] scroll-smooth"
         >
           {/* Scrollable Big Title */}
-          <header class="mb-24 lg:mb-28 pt-2">
+          <header class="mb-14 lg:mb-20 xl:mb-28 pt-1">
             <h1
               class="text-burgundy font-bold leading-[1.02]"
-              style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(3.2rem, 5vw, 5.6rem)' }}
+              style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(2.4rem, 4.6vw, 5.4rem)' }}
             >
               {FOUNDING_DAY.title}
             </h1>
@@ -229,7 +229,7 @@ export function FoundingDayScreen({ locale }: Props) {
 
         {/* Bottom-Right Pinned Back-to-Map Secondary Pill (aligned to timeline text axis) */}
         <div
-          class="pointer-events-none absolute bottom-0 inset-x-0 z-20 pr-24 lg:pr-28 pl-10 lg:pl-14 pt-12 pb-8"
+          class="pointer-events-none absolute bottom-0 inset-x-0 z-20 pr-18 md:pr-22 xl:pr-28 pl-6 md:pl-10 xl:pl-14 pt-10 pb-6 xl:pb-8"
           style={{
             background:
               'linear-gradient(to top, #FEF9E6 0%, #FEF9E6 62%, rgba(254, 249, 230, 0) 100%)',
@@ -239,7 +239,7 @@ export function FoundingDayScreen({ locale }: Props) {
             <button
               type="button"
               onClick={goToMap}
-              class="pointer-events-auto kiosk-press min-h-[60px] rounded-full bg-elevated text-ink border-2 border-dark/75 font-bold text-xl leading-none px-8 flex items-center justify-center gap-2.5 cursor-pointer shadow-[0_4px_14px_rgba(91,53,8,0.10)]"
+              class="pointer-events-auto kiosk-press min-h-[54px] xl:min-h-[60px] rounded-full bg-elevated text-ink border-2 border-dark/75 font-bold text-lg xl:text-xl leading-none px-7 xl:px-8 flex items-center justify-center gap-2.5 cursor-pointer shadow-[0_4px_14px_rgba(91,53,8,0.10)]"
             >
               <span>{ui.backToMap}</span>
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" class="shrink-0">
@@ -250,11 +250,11 @@ export function FoundingDayScreen({ locale }: Props) {
         </div>
       </div>
 
-      {/* LEFT COLUMN (RTL End): Unified Canvas + Centered Archival Photo */}
-      <aside class="relative z-10 w-[46%] h-full flex flex-col justify-center px-10 lg:px-14 py-10 shrink-0">
+      {/* LEFT COLUMN (Top Banner on iPad Portrait <lg, Left Showcase on lg+): Unified Canvas + Centered Archival Photo */}
+      <aside class="relative z-10 w-full h-[38vh] lg:w-[46%] lg:h-full flex flex-col justify-center px-6 md:px-10 lg:px-8 xl:px-14 pt-6 pb-2 lg:py-8 xl:py-10 shrink-0">
         {/* Centered Archival Photo Frame: Woven Sadu Tapestry Border + Stacked GPU Crossfade */}
         <div class="w-full h-full flex items-center justify-center min-h-0">
-          <SaduTapestryFrame class="w-full h-full max-h-[680px]">
+          <SaduTapestryFrame class="w-full h-full max-w-[640px] lg:max-w-none max-h-[34vh] lg:max-h-[76vh] xl:max-h-[680px]">
             {events.map((ev, idx) => {
               const isCurrent = idx === activeIndex;
               return (
