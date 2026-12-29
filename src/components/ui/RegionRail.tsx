@@ -35,7 +35,7 @@ export function RegionRail({ locale, regionId, activeTab, onSelectTab }: Props) 
   const patternId = `rail-sadu-${saduRegion.id}`;
 
   return (
-    <aside class="kiosk-contain relative overflow-hidden w-full lg:w-[232px] xl:w-[268px] 2xl:w-[308px] lg:h-full shrink-0 bg-burgundy border-b lg:border-b-0 lg:border-e border-gold/20 flex flex-col justify-between py-3 px-4 md:px-6 lg:py-5 xl:py-7 2xl:py-9 lg:px-4 xl:px-5 gap-3 lg:gap-4">
+    <aside class="kiosk-contain relative overflow-hidden w-full lg:w-[244px] xl:w-[280px] 2xl:w-[320px] lg:h-full shrink-0 bg-burgundy border-b lg:border-b-0 lg:border-e border-gold/20 flex flex-col justify-between py-3 px-4 md:px-6 lg:py-6 xl:py-8 2xl:py-9 lg:px-5 xl:px-6 gap-3 lg:gap-4">
       {/* Subtle region-specific Sadu decorative texture (pure vector SVG, centered horizontally) */}
       <div class="pointer-events-none select-none absolute inset-0 overflow-hidden" aria-hidden="true">
         <svg
@@ -80,8 +80,8 @@ export function RegionRail({ locale, regionId, activeTab, onSelectTab }: Props) 
       {/* Top Region Name (+ compact actions on iPad portrait <lg) */}
       <div class="relative z-10 flex items-center justify-between lg:justify-center lg:text-center lg:pt-1 gap-3">
         <h2
-          class="text-ink-inverse font-bold leading-[0.85] lg:leading-[0.78]"
-          style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(2rem, min(3vw, 4.8vh), 3.7rem)' }}
+          class="text-ink-inverse font-bold leading-[0.85] lg:leading-[0.76]"
+          style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(2.2rem, min(3.3vw, 5.2vh), 4rem)' }}
         >
           {region.name}
         </h2>
@@ -129,10 +129,10 @@ export function RegionRail({ locale, regionId, activeTab, onSelectTab }: Props) 
                 alt=""
                 aria-hidden="true"
                 draggable={false}
-                class="w-9 h-9 lg:w-10 lg:h-10 xl:w-11 xl:h-11 2xl:w-14 2xl:h-14 object-contain block"
+                class="w-9 h-9 lg:w-11 lg:h-11 xl:w-12 xl:h-12 2xl:w-14 2xl:h-14 object-contain block"
               />
               <span
-                class={`text-sm md:text-base xl:text-lg 2xl:text-xl font-bold leading-none transition-opacity duration-200 ${
+                class={`text-sm md:text-base lg:text-lg xl:text-xl font-bold leading-none transition-opacity duration-200 ${
                   isActive ? 'text-ink-inverse opacity-100' : 'text-[#C67B95] opacity-85 group-hover:opacity-100'
                 }`}
               >
@@ -148,7 +148,7 @@ export function RegionRail({ locale, regionId, activeTab, onSelectTab }: Props) 
         <button
           type="button"
           onClick={() => openRegionTab(nextRegion.id, 'history')}
-          class="kiosk-press relative w-full h-[72px] xl:h-[78px] 2xl:h-[86px] rounded-2xl overflow-hidden border border-ink-inverse/45 text-start cursor-pointer shadow-[0_6px_18px_rgba(40,4,18,0.28)]"
+          class="kiosk-press relative w-full h-[76px] xl:h-[82px] 2xl:h-[88px] rounded-2xl overflow-hidden border border-ink-inverse/45 text-start cursor-pointer shadow-[0_6px_18px_rgba(40,4,18,0.28)]"
         >
           <img
             src={nextRegion.cardImage}
@@ -179,7 +179,7 @@ export function RegionRail({ locale, regionId, activeTab, onSelectTab }: Props) 
         <button
           type="button"
           onClick={goToMap}
-          class="kiosk-press w-full min-h-[52px] xl:min-h-[56px] 2xl:min-h-[62px] rounded-full bg-canvas text-dark font-bold text-lg xl:text-xl leading-none px-4 flex items-center justify-center gap-2 cursor-pointer shadow-[0_6px_18px_rgba(40,4,18,0.24)]"
+          class="kiosk-press w-full min-h-[54px] xl:min-h-[58px] 2xl:min-h-[62px] rounded-full bg-canvas text-dark font-bold text-lg xl:text-xl leading-none px-4 flex items-center justify-center gap-2 cursor-pointer shadow-[0_6px_18px_rgba(40,4,18,0.24)]"
         >
           <span>{ui.backToMap}</span>
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true" class="shrink-0">
