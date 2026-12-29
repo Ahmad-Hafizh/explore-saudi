@@ -496,7 +496,7 @@ export function SaudiMap({ locale, interactive = true, ambient = false, onSelect
       <div
         ref={stageRef}
         style={{ transformOrigin: '0 0' }}
-        class="w-full h-full flex items-center justify-center pr-[34%] pl-4 py-5 lg:pr-[35%] lg:pl-6 lg:py-6"
+        class="w-full h-full flex items-center justify-start pl-6 pr-[36%] py-5 lg:pl-10 lg:pr-[36%] lg:py-6"
       >
         {mapVisual}
       </div>
@@ -504,7 +504,7 @@ export function SaudiMap({ locale, interactive = true, ambient = false, onSelect
       {/* Vertical Icon-Only Map Controls nestled between the Map and Right Editorial Column */}
       <div
         data-map-control="true"
-        class="absolute right-[32.5%] lg:right-[32%] top-[44%] -translate-y-1/2 z-30 flex flex-col items-center gap-2.5 p-2.5 rounded-full bg-elevated border-2 border-burgundy/25 shadow-[0_12px_32px_rgba(91,53,8,0.22)]"
+        class="absolute right-[33%] lg:right-[32.5%] top-[46%] -translate-y-1/2 z-30 flex flex-col items-center gap-2.5 p-2.5 rounded-full bg-elevated border-2 border-burgundy/25 shadow-[0_12px_32px_rgba(91,53,8,0.22)]"
         dir="ltr"
       >
         <button
