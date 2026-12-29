@@ -503,9 +503,9 @@ export function SaudiMap({ locale, interactive = true, ambient = false, onSelect
         </div>
       </div>
 
-      {/* Icon-Only Map Controls in the Open Bottom-Left Red Sea Corner (Zero Map Obstruction) */}
+      {/* Icon-Only Map Controls in the Open Bottom-Left Red Sea Corner — Baseline-Aligned with Story CTA */}
       <div
-        class="pointer-events-none absolute bottom-10 left-8 lg:bottom-12 lg:left-10 z-30"
+        class="pointer-events-none absolute bottom-20 left-8 lg:bottom-[88px] lg:left-11 z-30"
         dir="ltr"
       >
         <div
