@@ -503,14 +503,14 @@ export function SaudiMap({ locale, interactive = true, ambient = false, onSelect
         </div>
       </div>
 
-      {/* Icon-Only Map Controls in the Open Bottom-Left Corner — Baseline-Aligned with Story CTA across iPad/MacBook/Desktop */}
+      {/* Vertical Icon-Only Map Controls in the Open Bottom-Left Corner */}
       <div
         class="pointer-events-none absolute bottom-8 left-6 md:bottom-10 md:left-8 lg:bottom-10 lg:left-8 xl:bottom-[88px] xl:left-12 z-30"
         dir="ltr"
       >
         <div
           data-map-control="true"
-          class="pointer-events-auto flex flex-row items-center gap-2 xl:gap-2.5 p-2 xl:p-2.5 rounded-full bg-elevated border-2 border-dark/20 shadow-[0_12px_32px_rgba(91,53,8,0.18)]"
+          class="pointer-events-auto flex flex-col items-center gap-2 xl:gap-2.5 p-2 xl:p-2.5 rounded-full bg-elevated border-2 border-dark/20 shadow-[0_12px_32px_rgba(91,53,8,0.18)]"
         >
         <button
           type="button"
