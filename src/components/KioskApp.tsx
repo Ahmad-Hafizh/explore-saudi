@@ -40,11 +40,7 @@ export function KioskApp() {
   }, [screen]);
 
   return (
-    <div
-      class="w-screen h-screen overflow-hidden bg-canvas"
-      dir={locale === 'ar' ? 'rtl' : 'ltr'}
-      onContextMenu={(e) => e.preventDefault()}
-    >
+    <div class="w-screen h-screen overflow-hidden bg-canvas" dir={locale === 'ar' ? 'rtl' : 'ltr'}>
       {screen === 'map' && <MapScreen locale={locale} />}
       {screen === 'region' && (
         <RegionDetailScreen locale={locale} regionId={regionId} activeTab={activeTab} />
