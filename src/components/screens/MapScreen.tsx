@@ -57,13 +57,13 @@ export function MapScreen({ locale }: Props) {
             <span class="block whitespace-nowrap">{ui.mapTitleLine2}</span>
             <span class="block whitespace-nowrap">{ui.mapTitleLine3}</span>
           </h1>
-          <p class="text-dark text-lg lg:text-xl font-bold mt-3">
+          <p class="text-dark text-xl lg:text-2xl font-bold mt-4">
             يوم بدينا · ١١٣٩هـ / ١٧٢٧م
           </p>
-          <p class="text-ink-muted text-lg lg:text-xl leading-relaxed">
+          <p class="text-ink-muted text-xl lg:text-2xl leading-[1.75]">
             استكشف تاريخ وحاضر وثقافة وسياحة ١٣ منطقة سعودية. {ui.mapHint}.
           </p>
-          <p class="text-dark/80 text-base lg:text-lg font-bold mt-1">
+          <p class="text-dark/80 text-lg lg:text-xl font-bold mt-1">
             مشروع صالح الشمري وأحمد حفيظ
           </p>
         </div>
