@@ -59,6 +59,8 @@
 /* Global Kiosk Hardware Safeguards */
 html,
 body {
+  position: fixed;
+  inset: 0;
   height: 100%;
   width: 100%;
   margin: 0;
@@ -67,9 +69,10 @@ body {
   background-color: var(--color-canvas);
   color: var(--color-ink);
   font-family: var(--font-body);
-  touch-action: manipulation;
+  touch-action: pan-x pan-y;
   user-select: none;
   -webkit-user-select: none;
+  -webkit-text-size-adjust: 100%;
   overscroll-behavior: none;
   -webkit-tap-highlight-color: transparent;
 }
