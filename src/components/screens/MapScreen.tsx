@@ -46,8 +46,8 @@ export function MapScreen({ locale }: Props) {
         class="pointer-events-none select-none absolute bottom-1 inset-x-0 w-full h-[108px] lg:h-[132px] object-cover object-center z-[15]"
       />
 
-      {/* Right (RTL start) Floating Editorial Column */}
-      <div class="pointer-events-none absolute inset-y-0 right-0 z-20 w-[38%] min-w-[400px] max-w-[680px] flex flex-col justify-between px-10 py-14 lg:px-14 lg:py-16">
+      {/* Right (RTL start) Floating Editorial Column (leaves room for vertical right-edge map controls) */}
+      <div class="pointer-events-none absolute inset-y-0 right-0 z-20 w-[40%] min-w-[420px] max-w-[700px] flex flex-col justify-between pr-24 lg:pr-28 pl-10 lg:pl-14 py-14 lg:py-16">
         <div class="flex flex-col gap-3 pt-4">
           <h1
             class="text-burgundy font-bold leading-[0.75] tracking-normal"
@@ -61,7 +61,7 @@ export function MapScreen({ locale }: Props) {
             يوم بدينا · ١١٣٩هـ / ١٧٢٧م
           </p>
           <p class="text-ink-muted text-lg lg:text-xl leading-relaxed">
-            استكشف تاريخ وحاضر وثقافة وسياحة ١٣ منطقة سعودية.
+            استكشف تاريخ وحاضر وثقافة وسياحة ١٣ منطقة سعودية. {ui.mapHint}.
           </p>
           <p class="text-dark/80 text-base lg:text-lg font-bold mt-1">
             مشروع صالح الشمري وأحمد حفيظ

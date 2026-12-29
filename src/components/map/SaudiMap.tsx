@@ -501,16 +501,17 @@ export function SaudiMap({ locale, interactive = true, ambient = false, onSelect
         {mapVisual}
       </div>
 
-      {/* High-Contrast Tactile Zoom, Reset & Fullscreen Pill — positioned Bottom-Left to keep Jazan unobstructed */}
+      {/* Vertical Icon-Only Map Controls on Far-Right Middle (Zero Map Obstruction) */}
       <div
         data-map-control="true"
-        class="absolute bottom-6 left-6 lg:bottom-8 lg:left-8 z-30 flex items-center gap-2.5 px-4 py-2.5 rounded-full bg-elevated border-2 border-burgundy/25 shadow-[0_12px_32px_rgba(91,53,8,0.24)]"
+        class="absolute right-4 lg:right-6 top-1/2 -translate-y-1/2 z-30 flex flex-col items-center gap-2.5 p-2.5 rounded-full bg-elevated border-2 border-burgundy/25 shadow-[0_12px_32px_rgba(91,53,8,0.22)]"
         dir="ltr"
       >
         <button
           type="button"
           onClick={() => zoomAt(1.35, undefined, undefined, true)}
           aria-label="تكبير الخريطة"
+          title="تكبير الخريطة"
           class="kiosk-press w-12 h-12 rounded-full bg-burgundy text-ink-inverse flex items-center justify-center cursor-pointer"
         >
           <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
@@ -521,6 +522,7 @@ export function SaudiMap({ locale, interactive = true, ambient = false, onSelect
           type="button"
           onClick={() => zoomAt(0.74, undefined, undefined, true)}
           aria-label="تصغير الخريطة"
+          title="تصغير الخريطة"
           class="kiosk-press w-12 h-12 rounded-full bg-burgundy text-ink-inverse flex items-center justify-center cursor-pointer"
         >
           <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
@@ -531,17 +533,17 @@ export function SaudiMap({ locale, interactive = true, ambient = false, onSelect
           type="button"
           onClick={resetView}
           aria-label="إعادة ضبط الخريطة"
-          class={`kiosk-press h-12 px-5 rounded-full text-base font-bold leading-none flex items-center justify-center gap-2 cursor-pointer ${
+          title="إعادة ضبط الخريطة"
+          class={`kiosk-press w-12 h-12 rounded-full flex items-center justify-center cursor-pointer ${
             isZoomed
               ? 'bg-dark text-ink-inverse'
               : 'bg-canvas text-dark border border-dark/30'
           }`}
         >
-          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true" class="shrink-0">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" aria-hidden="true">
             <path d="M3 12a9 9 0 1 0 3-6.7L3 8" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
             <path d="M3 3v5h5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
           </svg>
-          <span>إعادة الضبط</span>
         </button>
         {canFullscreen && (
           <button
@@ -556,20 +558,16 @@ export function SaudiMap({ locale, interactive = true, ambient = false, onSelect
             }`}
           >
             {isFullscreen ? (
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" aria-hidden="true">
                 <path d="M8 3v5H3M16 3v5h5M8 21v-5H3M16 21v-5h5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
               </svg>
             ) : (
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" aria-hidden="true">
                 <path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
               </svg>
             )}
           </button>
         )}
-        <span class="h-6 w-px bg-tinted mx-1" aria-hidden="true" />
-        <span class="text-dark font-bold text-base leading-none pe-2 whitespace-nowrap flex items-center" dir="rtl">
-          انقر على أي منطقة للاستكشاف
-        </span>
       </div>
     </div>
   );
