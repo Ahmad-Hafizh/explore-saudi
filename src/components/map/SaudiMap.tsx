@@ -496,21 +496,21 @@ export function SaudiMap({ locale, interactive = true, ambient = false, onSelect
       <div
         ref={stageRef}
         style={{ transformOrigin: '0 0' }}
-        class="w-full h-full pl-3 pr-[38%] pt-12 pb-3 lg:pl-5 lg:pr-[38%] lg:pt-14 lg:pb-4"
+        class="w-full h-full pl-4 pr-[33%] pt-12 pb-4 lg:pl-8 lg:pr-[33%] lg:pt-14 lg:pb-5"
       >
-        <div class="w-full h-full flex items-center justify-start [container-type:size]">
+        <div class="w-full h-full flex items-center justify-center [container-type:size]">
           {mapVisual}
         </div>
       </div>
 
-      {/* Dedicated Full-Height Vertical Controls Column — Lower-Middle Reach Zone */}
+      {/* Icon-Only Map Controls in the Open Bottom-Left Red Sea Corner (Zero Map Obstruction) */}
       <div
-        class="pointer-events-none absolute inset-y-0 right-[30%] w-20 lg:w-24 z-30 flex items-end justify-center pb-[18vh]"
+        class="pointer-events-none absolute bottom-10 left-8 lg:bottom-12 lg:left-10 z-30"
         dir="ltr"
       >
         <div
           data-map-control="true"
-          class="pointer-events-auto flex flex-col items-center gap-2.5 p-2.5 rounded-full bg-elevated border-2 border-burgundy/25 shadow-[0_12px_32px_rgba(91,53,8,0.22)]"
+          class="pointer-events-auto flex flex-row items-center gap-2.5 p-2.5 rounded-full bg-elevated border-2 border-burgundy/25 shadow-[0_12px_32px_rgba(91,53,8,0.22)]"
         >
         <button
           type="button"
