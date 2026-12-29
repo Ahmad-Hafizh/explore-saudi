@@ -1,0 +1,207 @@
+{
+  "id": "SA05",
+  "slug": "qassim",
+  "history": {
+    "blocks": [
+      {
+        "heading": "قلب نجد وقوافل العقيلات",
+        "body": "اشتهرت القصيم عبر التاريخ بموقعها التجاري والزراعي في وسط نجد، وانطلقت منها قوافل «العقيلات» التي ربطت الجزيرة بالشام ومصر والعراق.",
+        "images": [
+          {
+            "src": "/images/regions/qassim/hist_uqaylat_1.webp",
+            "alt": "قوافل العقيلات التاريخية في القصيم"
+          }
+        ]
+      },
+      {
+        "heading": "الانضمام للمملكة ١٩٠٤م (١٣٢٢هـ)",
+        "body": "انضمت القصيم إلى مسيرة التوحيد عام ١٩٠٤م، وشهدت مواقعها التاريخية مثل برج الشنانة بالرس محطات بارزة في تاريخ المملكة.",
+        "images": [
+          {
+            "src": "/images/regions/qassim/hist_shinanah_bw.webp",
+            "alt": "برج الشنانة التاريخي في الرس قديماً"
+          }
+        ]
+      },
+      {
+        "heading": "تراث الأسواق والعمارة الطينية",
+        "body": "حافظت مدن بريدة وعنيزة والرس والمذنب على أسواقها التراثية وبيوتها الطينية مثل بيت البسام وسوق المسوكف.",
+        "images": [
+          {
+            "src": "/images/regions/qassim/hist_mud_2.webp",
+            "alt": "العمارة الطينية القديمة في القصيم",
+            "position": "center 80%"
+          }
+        ]
+      }
+    ],
+    "stamps": [
+      {
+        "src": "/images/regions/qassim/hist_uqaylat_1.webp",
+        "border": "#B87E6B",
+        "rotation": 7,
+        "alt": "قوافل العقيلات"
+      },
+      {
+        "src": "/images/regions/qassim/hist_shinanah_bw.webp",
+        "border": "#F3EDE2",
+        "rotation": -6,
+        "alt": "برج الشنانة"
+      },
+      {
+        "src": "/images/regions/qassim/hist_mud_2.webp",
+        "border": "#D6C1A3",
+        "rotation": 7,
+        "alt": "القصيم قديماً"
+      }
+    ]
+  },
+  "present": {
+    "blocks": [
+      {
+        "heading": "سلة غذاء المملكة وعاصمة التمور",
+        "body": "تُعدّ القصيم اليوم المركز الزراعي الأبرز في المملكة وتستضيف أكبر مهرجان للتمور في العالم ببريدة.",
+        "images": [
+          {
+            "src": "/images/regions/qassim/dates_market.webp",
+            "alt": "سوق ومهرجان تمور بريدة العالمي"
+          },
+          {
+            "src": "/images/regions/qassim/dates_fest_1.webp",
+            "alt": "إطلالة جوية لمهرجان تمور بريدة"
+          }
+        ]
+      },
+      {
+        "heading": "نهضة تعليمية وسياحة ريفية",
+        "body": "تزدهر المنطقة بالسياحة الريفية والمزارع التراثية والجامعات والفعاليات الثقافية في عنيزة وبريدة.",
+        "images": [
+          {
+            "src": "/images/regions/qassim/pres_farms.webp",
+            "alt": "مزارع النخيل والسياحة الريفية في القصيم"
+          }
+        ]
+      }
+    ],
+    "stamps": [
+      {
+        "src": "/images/regions/qassim/dates_market.webp",
+        "border": "#D6C1A3",
+        "rotation": 7,
+        "alt": "مهرجان التمور"
+      },
+      {
+        "src": "/images/regions/qassim/pres_farms.webp",
+        "border": "#8D977E",
+        "rotation": -4,
+        "alt": "السياحة الريفية"
+      }
+    ]
+  },
+  "culture": {
+    "blocks": [
+      {
+        "heading": "السدو النجدي القصيمي",
+        "body": "تشتهر نقشة السدو في القصيم بالمعينات المسنّنة الكبيرة والخطوط المتعرجة بألوان ترابية دافئة.",
+        "images": [
+          {
+            "src": "/images/regions/qassim/cult_sadu_qassim.webp",
+            "alt": "حرفة نسيج السدو القصيمي"
+          }
+        ]
+      },
+      {
+        "heading": "الكليجا والمطبخ القصيمي",
+        "body": "تتصدر «الكليجا» القصيمية والتمور السكرية ضيافة المنطقة إلى جانب القهوة السعودية والفنون النجدية الأصيلة.",
+        "images": [
+          {
+            "src": "/images/regions/qassim/cult_kleija_1.webp",
+            "alt": "قالب الكليجا القصيمية التراثي"
+          },
+          {
+            "src": "/images/regions/qassim/cult_kleija_2.webp",
+            "alt": "الكليجا القصيمية الطازجة"
+          }
+        ]
+      }
+    ],
+    "stamps": [
+      {
+        "src": "/images/regions/qassim/cult_sadu_qassim.webp",
+        "border": "#F3EDE2",
+        "rotation": -6,
+        "alt": "السدو القصيمي"
+      },
+      {
+        "src": "/images/regions/qassim/cult_kleija_2.webp",
+        "border": "#D6C1A3",
+        "rotation": 7,
+        "alt": "الكليجا القصيمية"
+      }
+    ]
+  },
+  "tourism": [
+    {
+      "title": "برج مياه بريدة",
+      "subtitle": "معلم حضاري بارز وإطلالة بانورامية على بريدة",
+      "src": "/images/regions/qassim/buraidah_tower_2.webp",
+      "border": "#F3EDE2"
+    },
+    {
+      "title": "برج الشنانة التاريخي",
+      "subtitle": "برج طيني شامخ يروي تاريخ محافظة الرس",
+      "src": "/images/regions/qassim/tour_shinanah_real.webp",
+      "border": "#D6C1A3"
+    },
+    {
+      "title": "عنيزة وسوق المسوكف",
+      "subtitle": "مدينة التراث والثقافة والأسواق الشعبية",
+      "src": "/images/regions/qassim/tour_musawkaf_2.webp",
+      "border": "#8D977E"
+    },
+    {
+      "title": "مزارع ومهرجان التمور",
+      "subtitle": "أكبر كرنفال للتمور السكرية في العالم",
+      "src": "/images/regions/qassim/dates_fest_2.webp",
+      "border": "#B87E6B"
+    },
+    {
+      "title": "بيت البسام التراثي",
+      "subtitle": "نموذج فريد للبيت النجدي الطيني الأصيل",
+      "src": "/images/regions/qassim/tour_bassam_real.webp",
+      "border": "#8FA1A6"
+    },
+    {
+      "title": "النفود والسياحة الريفية",
+      "subtitle": "منتجعات زراعية وكثبان ذهبية هادئة",
+      "src": "/images/regions/qassim/tour_nafud_real.webp",
+      "border": "#CFA670"
+    }
+  ],
+  "cities": [
+    {
+      "name": "بريدة",
+      "subtitle": "عاصمة القصيم وأكبر سوق عالمي للتمور وقلبها التجاري والزراعي النابض."
+    },
+    {
+      "name": "عنيزة",
+      "subtitle": "تُعرف بباريس نجد لأسواقها التراثية وبيت البسام ومهرجاناتها الثقافية والغضا."
+    },
+    {
+      "name": "الرس",
+      "subtitle": "مدينة تاريخية شامخة بمرقب الشنانة ومواقفها الوطنية العريقة في تاريخ التأسيس."
+    },
+    {
+      "name": "المذنب",
+      "subtitle": "بلدة نجدية أصيلة تشتهر ببلدتها التراثية المفتوحة وسوق المجلس القديم ومزارع النخيل."
+    },
+    {
+      "name": "البكيرية",
+      "subtitle": "مدينة زراعية وتراثية عريقة تشتهر بمقصورة السويلم والراجحي وبساتينها الخضراء."
+    },
+    {
+      "name": "عيون الجواء",
+      "subtitle": "موطن الشاعر الفارس عنترة بن شداد، غنية بالنقوش الثمودية والبلدة الطينية العريقة."
+    }
+  ]
+}

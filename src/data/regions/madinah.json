@@ -1,0 +1,208 @@
+{
+  "id": "SA03",
+  "slug": "madinah",
+  "history": {
+    "blocks": [
+      {
+        "heading": "طيبة الطيبة وأول عاصمة إسلامية",
+        "body": "استقبلت المدينة المنورة هجرة النبي ﷺ لتصبح منارة الإسلام الأولى، واحتضنت المسجد النبوي ومسجد قباء وتاريخاً مضيئاً في الحضارة.",
+        "images": [
+          {
+            "src": "/images/regions/madinah/hist_nabawi_3.webp",
+            "alt": "المسجد النبوي الشريف والقبة الخضراء قديماً",
+            "position": "center 35%"
+          }
+        ]
+      },
+      {
+        "heading": "العلا والحِجر عبر آلاف السنين",
+        "body": "تضم المنطقة إرثاً حضارياً عريقاً في العلا ومدائن صالح (الحِجر — أول موقع سعودي في اليونسكو) وخيبر وطريق القوافل القديم.",
+        "images": [
+          {
+            "src": "/images/regions/madinah/hist_alula_old_bw.webp",
+            "alt": "بلدة العلا القديمة التراثية"
+          }
+        ]
+      },
+      {
+        "heading": "الانضمام للمملكة ١٩٢٥م (١٣٤٤هـ)",
+        "body": "انضمت المدينة المنورة إلى الدولة السعودية عام ١٩٢٥م، لتحظى برعاية كبرى وتوسعات متواصلة للمسجد النبوي الشريف.",
+        "images": [
+          {
+            "src": "/images/regions/madinah/hist_madinah_old.webp",
+            "alt": "أفق المدينة المنورة التاريخي قديماً",
+            "position": "center 82%"
+          }
+        ]
+      }
+    ],
+    "stamps": [
+      {
+        "src": "/images/regions/madinah/hist_nabawi_3.webp",
+        "border": "#F3EDE2",
+        "rotation": -6,
+        "alt": "المسجد النبوي قديماً"
+      },
+      {
+        "src": "/images/regions/madinah/hist_alula_old_bw.webp",
+        "border": "#8D977E",
+        "rotation": -4,
+        "alt": "البلدة القديمة بالعلا"
+      },
+      {
+        "src": "/images/regions/madinah/hist_madinah_old.webp",
+        "border": "#D6C1A3",
+        "rotation": 7,
+        "alt": "المدينة المنورة قديماً"
+      }
+    ]
+  },
+  "present": {
+    "blocks": [
+      {
+        "heading": "رؤى المدينة وتطوير المسجد النبوي",
+        "body": "تشهد المدينة المنورة مشاريع تنموية كبرى كمشروع رؤى المدينة وقطار الحرمين السريع، لتعزيز تجربة الزوار والارتقاء بجودة الحياة حول المسجد النبوي الشريف.",
+        "images": [
+          {
+            "src": "/images/regions/madinah/pres_nabawi.webp",
+            "alt": "المسجد النبوي الشريف الحديث"
+          }
+        ]
+      },
+      {
+        "heading": "العُلا وجهة ثقافية وسياحية عالمية",
+        "body": "تتصدر العُلا المشهد الثقافي والسياحي العالمي بمتحفها المفتوح وبلدتها القديمة ومواسمها الفنية والتراثية التي تجذب الزوار من مختلف دول العالم.",
+        "images": [
+          {
+            "src": "/images/regions/madinah/alula_present.webp",
+            "alt": "العلا الحديثة وممشى البلدة القديمة"
+          }
+        ]
+      },
+      {
+        "heading": "ينبع الصناعية والبحر الأحمر",
+        "body": "تجمع المنطقة بين السكينة الروحانية والنهضة الصناعية والسياحة البحرية في ينبع وسواحل البحر الأحمر.",
+        "images": [
+          {
+            "src": "/images/regions/madinah/pres_yanbu_real.webp",
+            "alt": "واجهة ينبع وساحل البحر الأحمر"
+          }
+        ]
+      }
+    ],
+    "stamps": [
+      {
+        "src": "/images/regions/madinah/pres_nabawi.webp",
+        "border": "#F3EDE2",
+        "rotation": -6,
+        "alt": "توسعة المسجد النبوي"
+      },
+      {
+        "src": "/images/regions/madinah/alula_present.webp",
+        "border": "#D6C1A3",
+        "rotation": 7,
+        "alt": "العلا الحديثة"
+      },
+      {
+        "src": "/images/regions/madinah/pres_yanbu_real.webp",
+        "border": "#B87E6B",
+        "rotation": 7,
+        "alt": "ساحل ينبع"
+      }
+    ]
+  },
+  "culture": {
+    "blocks": [
+      {
+        "heading": "النقوش الحجازية الهندسية",
+        "body": "تتميز نقوش المدينة المنورة بالأشرطة الهندسية الأنيقة والمثلثات المتقابلة المتناغمة مع العمارة التراثية.",
+        "images": [
+          {
+            "src": "/images/regions/madinah/tour_alula_old.webp",
+            "alt": "العمارة الطينية والتراث المعماري في المنطقة"
+          }
+        ]
+      },
+      {
+        "heading": "الضيافة المدينية وتمر العجوة",
+        "body": "تشتهر المدينة بكرم أهلها وتمر العجوة الفاخر، والنعناع المديني، والأسواق التراثية والموسيقى الينبعاوية الساحلية.",
+        "images": [
+          {
+            "src": "/images/regions/madinah/cult_ajwa_dates.webp",
+            "alt": "موسم حصاد تمر العجوة في المدينة المنورة"
+          }
+        ]
+      }
+    ],
+    "stamps": [
+      {
+        "src": "/images/regions/madinah/tour_alula_old.webp",
+        "border": "#D6C1A3",
+        "rotation": 7,
+        "alt": "تراث العلا"
+      },
+      {
+        "src": "/images/regions/madinah/cult_ajwa_dates.webp",
+        "border": "#8D977E",
+        "rotation": -4,
+        "alt": "تمر العجوة"
+      }
+    ]
+  },
+  "tourism": [
+    {
+      "title": "المسجد النبوي الشريف",
+      "subtitle": "ثاني الحرمين الشريفين ومقصد المسلمين",
+      "src": "/images/regions/madinah/pres_nabawi.webp",
+      "border": "#F3EDE2"
+    },
+    {
+      "title": "جبل الفيل — العلا",
+      "subtitle": "تشكيل صخري طبيعي مذهل وسط صحراء العلا",
+      "src": "/images/regions/madinah/elephant_2.webp",
+      "border": "#D6C1A3"
+    },
+    {
+      "title": "مسجد قباء",
+      "subtitle": "أول مسجد بُني في الإسلام بالمدينة المنورة",
+      "src": "/images/regions/madinah/tour_quba_real.webp",
+      "border": "#8D977E"
+    },
+    {
+      "title": "بلدة العلا القديمة",
+      "subtitle": "أزقة طينية وواحات نخيل عمرها قرون",
+      "src": "/images/regions/madinah/tour_alula_old.webp",
+      "border": "#B87E6B"
+    },
+    {
+      "title": "ينبع والبحر الأحمر",
+      "subtitle": "شواطئ مرجانية وتاريخ بحري عريق",
+      "src": "/images/regions/madinah/pres_yanbu_real.webp",
+      "border": "#8FA1A6"
+    },
+    {
+      "title": "المدينة المنورة التراثية",
+      "subtitle": "تاريخ عريق يجمع الروحانية والأصالة",
+      "src": "/images/regions/madinah/city_medina.webp",
+      "border": "#CFA670"
+    }
+  ],
+  "cities": [
+    {
+      "name": "المدينة المنورة",
+      "subtitle": "طيبة الطيبة ومثوى النبي ﷺ وأول عاصمة في تاريخ الإسلام وموطن المسجد النبوي."
+    },
+    {
+      "name": "العُلا",
+      "subtitle": "متحف حي للتاريخ الإنساني وموطن الحِجر (مدائن صالح) والبلدة القديمة ودادان."
+    },
+    {
+      "name": "ينبع",
+      "subtitle": "ميناء تاريخي على البحر الأحمر ومدينة صناعية وسياحية ساحلية تشتهر بالبحر والغوص."
+    },
+    {
+      "name": "خيبر",
+      "subtitle": "واحة بركانية تاريخية عريقة بقلاعها الحجرية وعيونها الجارية وبساتين نخيلها."
+    }
+  ]
+}

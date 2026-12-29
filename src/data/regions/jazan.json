@@ -1,0 +1,211 @@
+{
+  "id": "SA09",
+  "slug": "jazan",
+  "history": {
+    "blocks": [
+      {
+        "heading": "جزر فرسان وميناء الجنوب العريق",
+        "body": "مثّلت جازان وجزر فرسان بوابة بحرية حيوية على البحر الأحمر منذ العصور القديمة، وتزخر بالآثار والقلاع كقلعة الدوسرية.",
+        "images": [
+          {
+            "src": "/images/regions/jazan/hist_farasan_bw.webp",
+            "alt": "قرية القصار التراثية في جزر فرسان"
+          }
+        ]
+      },
+      {
+        "heading": "تاريخ الجبال والسهول التهامية",
+        "body": "تجمع المنطقة بين تاريخ جبال فيفاء والداير الزراعي العريق وبين تراث السهول الساحلية وصيد اللؤلؤ.",
+        "images": [
+          {
+            "src": "/images/regions/jazan/hist_fayfa_bw.webp",
+            "alt": "جبال فيفاء والمدرجات الجبلية في جازان"
+          }
+        ]
+      },
+      {
+        "heading": "الانضمام للمملكة ١٩٣٠م (١٣٤٩هـ)",
+        "body": "انضمت منطقة جازان إلى الدولة السعودية عام ١٩٣٠م لتنطلق في مسيرة نمو اقتصادي وبحري وزراعي واسع.",
+        "images": [
+          {
+            "src": "/images/regions/jazan/hist_dosariyah_bw.webp",
+            "alt": "قلعة الدوسرية التاريخية في جازان"
+          }
+        ]
+      }
+    ],
+    "stamps": [
+      {
+        "src": "/images/regions/jazan/hist_farasan_bw.webp",
+        "border": "#D6C1A3",
+        "rotation": 7,
+        "alt": "تراث فرسان"
+      },
+      {
+        "src": "/images/regions/jazan/hist_fayfa_bw.webp",
+        "border": "#8D977E",
+        "rotation": -4,
+        "alt": "جبال فيفاء"
+      },
+      {
+        "src": "/images/regions/jazan/hist_dosariyah_bw.webp",
+        "border": "#F3EDE2",
+        "rotation": -6,
+        "alt": "قلعة الدوسرية"
+      }
+    ]
+  },
+  "present": {
+    "blocks": [
+      {
+        "heading": "مدينة جازان والنهضة الاقتصادية والبحرية",
+        "body": "تشهد مدينة جازان تطوراً عمرانياً واقتصادياً متسارعاً من خلال مدينة جازان للصناعات الأساسية والتحويلية ومينائها الحيوي وواجهاتها البحرية الحديثة.",
+        "images": [
+          {
+            "src": "/images/regions/jazan/corniche_real.webp",
+            "alt": "واجهة ومدينة جازان الحديثة"
+          }
+        ]
+      },
+      {
+        "heading": "موطن البن الخولاني والمدرجات الجبلية",
+        "body": "تتصدر مرتفعات جازان إنتاج البن الخولاني السعودي الفاخر على مدرجاتها الجبلية الخضراء، إلى جانب المانجو والفواكه الاستوائية الفريدة.",
+        "images": [
+          {
+            "src": "/images/regions/jazan/coffee_terraces.webp",
+            "alt": "مدرجات مزارع البن الخولاني فوق السحاب"
+          }
+        ]
+      },
+      {
+        "heading": "وجهة بحرية وجبلية فريدة",
+        "body": "تستقطب جزر فرسان ووادي لجب الزوار بجمالها البكر وتنوعها البيئي المذهل.",
+        "images": [
+          {
+            "src": "/images/regions/jazan/farasan_real.webp",
+            "alt": "جزر فرسان ومحمية المانغروف الفيروزية"
+          }
+        ]
+      }
+    ],
+    "stamps": [
+      {
+        "src": "/images/regions/jazan/corniche_real.webp",
+        "border": "#F3EDE2",
+        "rotation": -6,
+        "alt": "واجهة جازان"
+      },
+      {
+        "src": "/images/regions/jazan/farasan_real.webp",
+        "border": "#D6C1A3",
+        "rotation": 7,
+        "alt": "جزر فرسان"
+      }
+    ]
+  },
+  "culture": {
+    "blocks": [
+      {
+        "heading": "النقوش الجنوبية الساحلية",
+        "body": "تتميز نقوش جازان بزخارفها المتنوعة المرتبطة بالزراعة والبيئة الساحلية والمعينات الدقيقة المتناغمة.",
+        "images": [
+          {
+            "src": "/images/regions/jazan/cult_ushah.webp",
+            "alt": "العشة الجازانية التهامية بزخارفها الملونة",
+            "position": "center 40%"
+          }
+        ]
+      },
+      {
+        "heading": "الفل الجازاني والبن الخولاني",
+        "body": "تشتهر المنطقة بعقود الفل والكادي، ورقصات السيف والعزاوي، ومطبخها الغني بالمغش والمرسة والسمك المشوي.",
+        "images": [
+          {
+            "src": "/images/regions/jazan/cult_full_jasmine.webp",
+            "alt": "الفل الجازاني العطري"
+          },
+          {
+            "src": "/images/regions/jazan/cult_khawlani_beans.webp",
+            "alt": "قطاف البن الخولاني السعودي في جبال جازان"
+          }
+        ]
+      }
+    ],
+    "stamps": [
+      {
+        "src": "/images/regions/jazan/cult_ushah.webp",
+        "border": "#8D977E",
+        "rotation": -4,
+        "alt": "العشة الجازانية"
+      },
+      {
+        "src": "/images/regions/jazan/cult_full_jasmine.webp",
+        "border": "#F3EDE2",
+        "rotation": -6,
+        "alt": "الفل الجازاني"
+      },
+      {
+        "src": "/images/regions/jazan/cult_khawlani_beans.webp",
+        "border": "#D6C1A3",
+        "rotation": 7,
+        "alt": "البن الخولاني"
+      }
+    ]
+  },
+  "tourism": [
+    {
+      "title": "جزر فرسان",
+      "subtitle": "أرخبيل ساحر بمياه فيروزية ومحمية غزلان ومرجان",
+      "src": "/images/regions/jazan/farasan_real.webp",
+      "border": "#F3EDE2"
+    },
+    {
+      "title": "وادي لجب",
+      "subtitle": "صدع صخري مهيب بشلالات ومياه جارية وسط الجبال",
+      "src": "/images/regions/jazan/lajab_1.webp",
+      "border": "#D6C1A3"
+    },
+    {
+      "title": "قلعة الدوسرية التاريخية",
+      "subtitle": "قلعة مطلّة على ميناء ومدينة جازان",
+      "src": "/images/regions/jazan/dosariyah_real.webp",
+      "border": "#8D977E"
+    },
+    {
+      "title": "ساحل وواجهة جازان",
+      "subtitle": "شواطئ خلابة وأمسيات بحرية على البحر الأحمر",
+      "src": "/images/regions/jazan/corniche_real.webp",
+      "border": "#B87E6B"
+    },
+    {
+      "title": "مدرجات البن الخولاني",
+      "subtitle": "مزارع البن السعودي الفاخر في جبال جازان",
+      "src": "/images/regions/jazan/coffee_terraces.webp",
+      "border": "#8FA1A6"
+    },
+    {
+      "title": "قرية جازان التراثية",
+      "subtitle": "نموذج حي للتراث التهامي والجبلي والبحري",
+      "src": "/images/regions/jazan/heritage_village_2.webp",
+      "border": "#CFA670"
+    }
+  ],
+  "cities": [
+    {
+      "name": "مدينة جازان",
+      "subtitle": "العاصمة الساحلية ومركز التجارة البحرية ومهرجان المانجو والزراعة الاستوائية."
+    },
+    {
+      "name": "جزر فرسان",
+      "subtitle": "أرخبيل بحري فريد في البحر الأحمر بمحمياته الطبيعية وشعابه المرجانية وبيوته التراثية."
+    },
+    {
+      "name": "فيفاء",
+      "subtitle": "جبال خضراء بمدرجات زراعية معلّقة بين السحب وموطن زراعة البن الخولاني السعودي."
+    },
+    {
+      "name": "صبيا",
+      "subtitle": "حاضرة تاريخية عريقة كانت عاصمة المخلاف السليماني ومنارة للعلم والأدب في الجنوب."
+    }
+  ]
+}

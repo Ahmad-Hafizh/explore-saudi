@@ -1,0 +1,206 @@
+{
+  "id": "SA12",
+  "slug": "al-jawf",
+  "history": {
+    "blocks": [
+      {
+        "heading": "دومة الجندل وأعمدة الرجاجيل",
+        "body": "تُعدّ الجوف من أقدم مواطن الحضارة في الجزيرة العربية، وتضم أعمدة الرجاجيل الغامضة التي تعود لأكثر من ٦ آلاف عام وقلعة مارد الشامخة.",
+        "images": [
+          {
+            "src": "/images/regions/al-jawf/mystery_1_bw.webp",
+            "alt": "أعمدة الرجاجيل الأثرية في الجوف"
+          }
+        ]
+      },
+      {
+        "heading": "مسجد عمر بن الخطاب وقلعة زعبل",
+        "body": "تحتضن دومة الجندل مسجد عمر بن الخطاب التاريخي بمئذنته الحجرية الفريدة، فيما تطل قلعة زعبل على سكاكا.",
+        "images": [
+          {
+            "src": "/images/regions/al-jawf/hist_omar_bw.webp",
+            "alt": "مسجد عمر بن الخطاب التاريخي في دومة الجندل"
+          }
+        ]
+      },
+      {
+        "heading": "الانضمام للمملكة ١٩٢٢م (١٣٤١هـ)",
+        "body": "انضمت الجوف إلى المملكة العربية السعودية عام ١٩٢٢م لتشهد نهضة زراعية وعمرانية متواصلة.",
+        "images": [
+          {
+            "src": "/images/regions/al-jawf/hist_marid_bw.webp",
+            "alt": "قلعة مارد التاريخية في دومة الجندل"
+          }
+        ]
+      }
+    ],
+    "stamps": [
+      {
+        "src": "/images/regions/al-jawf/mystery_1_bw.webp",
+        "border": "#8D977E",
+        "rotation": -4,
+        "alt": "أعمدة الرجاجيل"
+      },
+      {
+        "src": "/images/regions/al-jawf/hist_omar_bw.webp",
+        "border": "#D6C1A3",
+        "rotation": 7,
+        "alt": "مسجد عمر بن الخطاب"
+      },
+      {
+        "src": "/images/regions/al-jawf/hist_marid_bw.webp",
+        "border": "#F3EDE2",
+        "rotation": -6,
+        "alt": "قلعة مارد"
+      }
+    ]
+  },
+  "present": {
+    "blocks": [
+      {
+        "heading": "عاصمة الزيتون في المملكة",
+        "body": "تشتهر الجوف اليوم بأكبر مزارع الزيتون الحديثة في العالم، وتنتج أجود أنواع زيت الزيتون العضوي السعودي.",
+        "images": [
+          {
+            "src": "/images/regions/al-jawf/olives_real.webp",
+            "alt": "مزارع الزيتون الحديثة في منطقة الجوف"
+          }
+        ]
+      },
+      {
+        "heading": "محطة سكاكا للطاقة الشمسية",
+        "body": "يُعدّ مشروع سكاكا للطاقة الشمسية أولى محطات الطاقة المتجددة على مستوى المرافق في المملكة، وركيزة رئيسية لتحول الطاقة النظيفة ضمن رؤية ٢٠٣٠.",
+        "images": [
+          {
+            "src": "/images/regions/al-jawf/pres_solar.webp",
+            "alt": "محطة سكاكا للطاقة الشمسية"
+          }
+        ]
+      },
+      {
+        "heading": "محطة دومة الجندل لطاقة الرياح",
+        "body": "تحتضن دومة الجندل أكبر محطة لطاقة الرياح في المملكة، لتزويد عشرات الآلاف من المنازل بالطاقة النظيفة وتعزيز الاستدامة البيئية.",
+        "images": [
+          {
+            "src": "/images/regions/al-jawf/pres_wind.webp",
+            "alt": "محطة دومة الجندل لطاقة الرياح"
+          }
+        ]
+      }
+    ],
+    "stamps": [
+      {
+        "src": "/images/regions/al-jawf/olives_real.webp",
+        "border": "#F3EDE2",
+        "rotation": -6,
+        "alt": "مزارع الجوف"
+      },
+      {
+        "src": "/images/regions/al-jawf/pres_solar.webp",
+        "border": "#D6C1A3",
+        "rotation": 7,
+        "alt": "الطاقة الشمسية في سكاكا"
+      },
+      {
+        "src": "/images/regions/al-jawf/pres_wind.webp",
+        "border": "#8D977E",
+        "rotation": -4,
+        "alt": "طاقة الرياح في دومة الجندل"
+      }
+    ]
+  },
+  "culture": {
+    "blocks": [
+      {
+        "heading": "السدو البدوي الجوفي",
+        "body": "يتميز السدو في الجوف بأعمدته الصحراوية الهندسية المتناسقة وخطوطه الدقيقة ذات الطابع البدوي الأصيل.",
+        "images": [
+          {
+            "src": "/images/regions/al-jawf/dara_1.webp",
+            "alt": "العمارة الحجرية والأزقة التراثية في حي الدرع بالجوف"
+          }
+        ]
+      },
+      {
+        "heading": "حلوة الجوف ومهرجان الزيتون",
+        "body": "تحتفي المنطقة سنوياً بمهرجان الزيتون الدولي وبتمور «حلوة الجوف» الشهيرة والضيافة الشمالية الدافئة.",
+        "images": [
+          {
+            "src": "/images/regions/al-jawf/cult_helwat_olive.webp",
+            "alt": "مهرجان زيتون الجوف الدولي"
+          }
+        ]
+      }
+    ],
+    "stamps": [
+      {
+        "src": "/images/regions/al-jawf/dara_1.webp",
+        "border": "#F3EDE2",
+        "rotation": -6,
+        "alt": "إرث الجوف"
+      },
+      {
+        "src": "/images/regions/al-jawf/cult_helwat_olive.webp",
+        "border": "#D6C1A3",
+        "rotation": 7,
+        "alt": "مهرجان الزيتون"
+      }
+    ]
+  },
+  "tourism": [
+    {
+      "title": "قلعة مارد التاريخية",
+      "subtitle": "حصن حجري شامخ في دومة الجندل عمره ألفا عام",
+      "src": "/images/regions/al-jawf/marid_real.webp",
+      "border": "#F3EDE2"
+    },
+    {
+      "title": "قلعة زعبل — سكاكا",
+      "subtitle": "قلعة تاريخية مطلة على مدينة سكاكا القديمة",
+      "src": "/images/regions/al-jawf/zaabal_real.webp",
+      "border": "#D6C1A3"
+    },
+    {
+      "title": "أعمدة الرجاجيل الأثرية",
+      "subtitle": "أعمدة حجرية غامضة تعود للألف الرابع قبل الميلاد",
+      "src": "/images/regions/al-jawf/mystery_1.webp",
+      "border": "#8D977E"
+    },
+    {
+      "title": "بحيرة دومة الجندل",
+      "subtitle": "واحة مائية خلابة وسط الصحراء الشمالية",
+      "src": "/images/regions/al-jawf/dumat_lake.webp",
+      "border": "#B87E6B"
+    },
+    {
+      "title": "مزارع الزيتون في الجوف",
+      "subtitle": "ملايين أشجار الزيتون ومهرجان الزيتون الدولي",
+      "src": "/images/regions/al-jawf/olives_real.webp",
+      "border": "#8FA1A6"
+    },
+    {
+      "title": "حي الدرع التاريخي",
+      "subtitle": "تاريخ عريق يجمع الآثار بالعمارة الحجرية القديمة",
+      "src": "/images/regions/al-jawf/dara_2.webp",
+      "border": "#CFA670"
+    }
+  ],
+  "cities": [
+    {
+      "name": "سكاكا",
+      "subtitle": "عاصمة الجوف وموطن قلعة زعبل الشاهقة وأعمدة الرجاجيل الأثرية وبئر سيسرا."
+    },
+    {
+      "name": "دومة الجندل",
+      "subtitle": "إحدى أقدم الواحات العربية، تحتضن مسجد عمر بن الخطاب وقلعة مارد والبحيرة الفريدة."
+    },
+    {
+      "name": "القريات",
+      "subtitle": "بوابة المملكة الشمالية وموطن قصر كاف الحجري ومحميات السهول الشمالية."
+    },
+    {
+      "name": "طبرجل",
+      "subtitle": "قلب سلة الغذاء الشمالية وأحد أكبر مراكز إنتاج الزيتون والتمور والفاكهة في المملكة."
+    }
+  ]
+}

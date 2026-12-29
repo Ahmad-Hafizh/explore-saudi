@@ -1,0 +1,202 @@
+{
+  "id": "SA14",
+  "slug": "asir",
+  "history": {
+    "blocks": [
+      {
+        "heading": "قرى الحجر وطرق القوافل الجنوبية",
+        "body": "اشتهرت عسير بقرى الحصون الحجرية المذهلة كقرية رجال ألمع التي كانت ممراً تجارياً وثقافياً يربط اليمن والحجاز.",
+        "images": [
+          {
+            "src": "/images/regions/asir/hist_rijal_bw.webp",
+            "alt": "قرية رجال ألمع الحجرية التراثية"
+          }
+        ]
+      },
+      {
+        "heading": "قصر شدا والتراث العسيري",
+        "body": "تحتضن أبها قصر شدا التاريخي والقرى المعلقة كقرية الحبلة التي تروي براعة الإنسان العسيري في التكيف مع الجبال.",
+        "images": [
+          {
+            "src": "/images/regions/asir/hist_shada_bw.webp",
+            "alt": "قصر شدا وسوق أبها قديماً"
+          }
+        ]
+      },
+      {
+        "heading": "الانضمام للمملكة ١٩٢٠م (١٣٣٨هـ)",
+        "body": "انضمت عسير إلى مسيرة توحيد المملكة عام ١٩٢٠م، لتنعم بالأمن وتصبح من أبرز المصايف السياحية في الجزيرة العربية.",
+        "images": [
+          {
+            "src": "/images/regions/asir/hist_habala_bw.webp",
+            "alt": "قرية الحبلة المعلقة التاريخية في عسير"
+          }
+        ]
+      }
+    ],
+    "stamps": [
+      {
+        "src": "/images/regions/asir/hist_rijal_bw.webp",
+        "border": "#F3EDE2",
+        "rotation": -6,
+        "alt": "رجال ألمع"
+      },
+      {
+        "src": "/images/regions/asir/hist_shada_bw.webp",
+        "border": "#D6C1A3",
+        "rotation": 7,
+        "alt": "قصر شدا"
+      },
+      {
+        "src": "/images/regions/asir/hist_habala_bw.webp",
+        "border": "#8D977E",
+        "rotation": -4,
+        "alt": "قرية الحبلة"
+      }
+    ]
+  },
+  "present": {
+    "blocks": [
+      {
+        "heading": "قمم السودة والسياحة الجبلية العالمية",
+        "body": "تشهد المنطقة تحولاً سياحياً كبيراً عبر مشروع «قمم السودة» واستراتيجية تطوير عسير «قمم وشيم».",
+        "images": [
+          {
+            "src": "/images/regions/asir/soudah_cable.webp",
+            "alt": "تلفريك ومنحدرات السودة في عسير"
+          }
+        ]
+      },
+      {
+        "heading": "أبها وجهة الصيف والضباب",
+        "body": "تستقبل أبها والمحافظات الجبلية ملايين الزوار سنوياً للاستمتاع بالأجواء المعتدلة والفعاليات الثقافية والفنية.",
+        "images": [
+          {
+            "src": "/images/regions/asir/abha_fog.webp",
+            "alt": "الجبل الأخضر والضباب فوق مدينة أبها"
+          },
+          {
+            "src": "/images/regions/asir/city_abha.webp",
+            "alt": "أشجار الجاكرندا البنفسجية في أبها"
+          }
+        ]
+      }
+    ],
+    "stamps": [
+      {
+        "src": "/images/regions/asir/soudah_cable.webp",
+        "border": "#D6C1A3",
+        "rotation": 7,
+        "alt": "قمم السودة"
+      },
+      {
+        "src": "/images/regions/asir/abha_fog.webp",
+        "border": "#F3EDE2",
+        "rotation": -6,
+        "alt": "مدينة أبها"
+      }
+    ]
+  },
+  "culture": {
+    "blocks": [
+      {
+        "heading": "القط العسيري (تراث عالمي — اليونسكو)",
+        "body": "فن زخرفي نسائي فريد يزيّن جدران المنازل بمثلثات وأشكال هندسية ملونة وزاهية مسجّلة في اليونسكو.",
+        "images": [
+          {
+            "src": "/images/regions/asir/cult_qatt_real.webp",
+            "alt": "فن القط العسيري التراثي المسجل في اليونسكو"
+          }
+        ]
+      },
+      {
+        "heading": "الخطوة العسيرية والعصابة المزهرة",
+        "body": "تشتهر عسير برقصة الخطوة العسيرية، وأكاليل الزهور العطرية (الكاذي والريحان)، وأطباق العريكة والحنيذ.",
+        "images": [
+          {
+            "src": "/images/regions/asir/cult_khatwah.webp",
+            "alt": "أداء رقصة الخطوة العسيرية التراثية"
+          }
+        ]
+      }
+    ],
+    "stamps": [
+      {
+        "src": "/images/regions/asir/cult_qatt_real.webp",
+        "border": "#F3EDE2",
+        "rotation": -6,
+        "alt": "القط العسيري"
+      },
+      {
+        "src": "/images/regions/asir/cult_khatwah.webp",
+        "border": "#D6C1A3",
+        "rotation": 7,
+        "alt": "الخطوة العسيرية"
+      }
+    ]
+  },
+  "tourism": [
+    {
+      "title": "قرية رجال ألمع التراثية",
+      "subtitle": "قرية حجرية مذهلة بحصونها المتعددة الطوابق",
+      "src": "/images/regions/asir/rijal_1.webp",
+      "border": "#F3EDE2"
+    },
+    {
+      "title": "مدينة أبها",
+      "subtitle": "عروس الجبل وإطلالات الضباب والأجواء العليلة",
+      "src": "/images/regions/asir/abha_fog.webp",
+      "border": "#D6C1A3"
+    },
+    {
+      "title": "جبل السودة",
+      "subtitle": "أعلى قمم المملكة وغابات العرعر الكثيفة",
+      "src": "/images/regions/asir/soudah_mtn.webp",
+      "border": "#8D977E"
+    },
+    {
+      "title": "قرية الحبلة المعلقة",
+      "subtitle": "قرية تاريخية مهيبة على حافة جرف صخري",
+      "src": "/images/regions/asir/habala_1.webp",
+      "border": "#B87E6B"
+    },
+    {
+      "title": "فن القط العسيري",
+      "subtitle": "ألوان وزخارف هندسية مسجلة في اليونسكو",
+      "src": "/images/regions/asir/cult_qatt_real.webp",
+      "border": "#8FA1A6"
+    },
+    {
+      "title": "قصر شدا ومنتزه عسير",
+      "subtitle": "تراث معماري وإطلالات طبيعية ساحرة",
+      "src": "/images/regions/asir/soudah_cable.webp",
+      "border": "#CFA670"
+    }
+  ],
+  "cities": [
+    {
+      "name": "أبها",
+      "subtitle": "عاصمة عسير المرتفعة فوق السحاب ومركز فن القط العسيري وحي البسطة والمفتاحة."
+    },
+    {
+      "name": "خميس مشيط",
+      "subtitle": "أكبر مركز تجاري وحضري حيوي في جنوب غرب المملكة وموطن الأسواق الشعبية العريقة."
+    },
+    {
+      "name": "رجال ألمع",
+      "subtitle": "قرية الحصون الحجرية الشاهقة وأيقونة التراث المعماري الجنوبي والبن العسيري."
+    },
+    {
+      "name": "النماص",
+      "subtitle": "مدينة الضباب والقمم العالية على جبال السروات بمتاحفها التراثية وغاباتها الخضراء."
+    },
+    {
+      "name": "تنومة",
+      "subtitle": "ملاذ جبلي ساحر يشتهر بشلالاته الموسمية ومنتزهاته الطبيعية ومناخه البارد صيفاً."
+    },
+    {
+      "name": "محايل عسير",
+      "subtitle": "بوابة تهامة عسير ومشتى المنطقة الدافئ بأسواقها الشعبية وأوديتها الخصبة."
+    }
+  ]
+}

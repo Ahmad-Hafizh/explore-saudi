@@ -1,0 +1,200 @@
+{
+  "id": "SA11",
+  "slug": "al-bahah",
+  "history": {
+    "blocks": [
+      {
+        "heading": "قرية ذي عين الرخامية",
+        "body": "تُعدّ قرية ذي عين الأثرية المبنية فوق جبل من الرخام الأبيض منذ أكثر من ٤٠٠ عام أيقونة العمارة الحجرية في جنوب المملكة.",
+        "images": [
+          {
+            "src": "/images/regions/al-bahah/hist_thee_ain_bw.webp",
+            "alt": "قرية ذي عين الأثرية فوق جبل الرخام الأبيض"
+          }
+        ]
+      },
+      {
+        "heading": "حصون السراة وتاريخ القبائل",
+        "body": "تنتشر في الباحة الحصون الحجرية الشاهقة والمدرجات الزراعية العريقة التي تحكي تاريخ الاستقرار في جبال السراة.",
+        "images": [
+          {
+            "src": "/images/regions/al-bahah/hist_forts_bw.webp",
+            "alt": "الحصون الحجرية التراثية في جبال السراة بالباحة"
+          }
+        ]
+      },
+      {
+        "heading": "الانضمام للمملكة ١٩٢٠م (١٣٣٨هـ)",
+        "body": "انضمت منطقة الباحة إلى المملكة عام ١٩٢٠م لتنطلق نحو التنمية مع الحفاظ على طبيعتها الخلابة وتراثها.",
+        "images": [
+          {
+            "src": "/images/regions/al-bahah/hist_forts2_bw.webp",
+            "alt": "القرى الحجرية التاريخية في منطقة الباحة"
+          }
+        ]
+      }
+    ],
+    "stamps": [
+      {
+        "src": "/images/regions/al-bahah/hist_thee_ain_bw.webp",
+        "border": "#F3EDE2",
+        "rotation": -6,
+        "alt": "قرية ذي عين"
+      },
+      {
+        "src": "/images/regions/al-bahah/hist_forts_bw.webp",
+        "border": "#D6C1A3",
+        "rotation": 7,
+        "alt": "الحصون الحجرية"
+      },
+      {
+        "src": "/images/regions/al-bahah/hist_forts2_bw.webp",
+        "border": "#8D977E",
+        "rotation": -4,
+        "alt": "تراث الباحة"
+      }
+    ]
+  },
+  "present": {
+    "blocks": [
+      {
+        "heading": "لؤلؤة السراة والسياحة البيئية",
+        "body": "تزدهر الباحة كوجهة صيفية هادئة بغاباتها الكثيفة مثل غابة رغدان ومنتزهاتها الجبلية ومزارع الرمان والعسل.",
+        "images": [
+          {
+            "src": "/images/regions/al-bahah/raghadan_real.webp",
+            "alt": "منتزه وغابة رغدان في الباحة"
+          }
+        ]
+      },
+      {
+        "heading": "حماية التراث الجبلي",
+        "body": "تعمل مشاريع التطوير على تأهيل القرى الحجرية التراثية ومسارات الهايكنج في جبال شدا والسراة.",
+        "images": [
+          {
+            "src": "/images/regions/al-bahah/sarawat_fog.webp",
+            "alt": "الجسر المعلق وإطلالات جبال السراة في الباحة"
+          }
+        ]
+      }
+    ],
+    "stamps": [
+      {
+        "src": "/images/regions/al-bahah/raghadan_real.webp",
+        "border": "#F3EDE2",
+        "rotation": -6,
+        "alt": "غابة رغدان"
+      },
+      {
+        "src": "/images/regions/al-bahah/sarawat_fog.webp",
+        "border": "#D6C1A3",
+        "rotation": 7,
+        "alt": "مرتفعات السراة"
+      }
+    ]
+  },
+  "culture": {
+    "blocks": [
+      {
+        "heading": "النقوش الجنوبية المتدرجة",
+        "body": "تتميز نقوش الباحة بالمعينات الهندسية المتدرجة والزخارف النباتية المستلهمة من طبيعة الجبال والوديان.",
+        "images": [
+          {
+            "src": "/images/regions/al-bahah/cult_stone_art.webp",
+            "alt": "الحصون الحجرية والزخارف المعمارية في الباحة"
+          }
+        ]
+      },
+      {
+        "heading": "العرضة الجنوبية والعسل الجبلي",
+        "body": "تشتهر المنطقة بالعرضة الجنوبية واللعب الشعبي، وإنتاج أجود أنواع العسل الجبلي والرمان والخبزة المقناة.",
+        "images": [
+          {
+            "src": "/images/regions/al-bahah/cult_ardah_south.webp",
+            "alt": "أداء العرضة الجنوبية التراثية"
+          },
+          {
+            "src": "/images/regions/al-bahah/cult_honey.webp",
+            "alt": "إنتاج العسل الجبلي الأصيل في الباحة"
+          }
+        ]
+      }
+    ],
+    "stamps": [
+      {
+        "src": "/images/regions/al-bahah/cult_stone_art.webp",
+        "border": "#F3EDE2",
+        "rotation": -6,
+        "alt": "العمارة الحجرية"
+      },
+      {
+        "src": "/images/regions/al-bahah/cult_ardah_south.webp",
+        "border": "#D6C1A3",
+        "rotation": 7,
+        "alt": "العرضة الجنوبية"
+      },
+      {
+        "src": "/images/regions/al-bahah/cult_honey.webp",
+        "border": "#8D977E",
+        "rotation": -4,
+        "alt": "العسل الجبلي"
+      }
+    ]
+  },
+  "tourism": [
+    {
+      "title": "قرية ذي عين الأثرية",
+      "subtitle": "قرية حجرية ساحرة فوق جبل من الرخام الأبيض",
+      "src": "/images/regions/al-bahah/thee_ain_real.webp",
+      "border": "#F3EDE2"
+    },
+    {
+      "title": "غابة رغدان",
+      "subtitle": "غابة عرعر كثيفة وإطلالات بانورامية على تهامة",
+      "src": "/images/regions/al-bahah/raghadan_real.webp",
+      "border": "#D6C1A3"
+    },
+    {
+      "title": "الحصون الحجرية التراثية",
+      "subtitle": "أبراج دفاعية وتراث معماري أصيل",
+      "src": "/images/regions/al-bahah/forts_1.webp",
+      "border": "#8D977E"
+    },
+    {
+      "title": "مرتفعات جبال السراة",
+      "subtitle": "مدرجات زراعية خضراء وأجواء جبلية باردة",
+      "src": "/images/regions/al-bahah/sarawat_fog.webp",
+      "border": "#B87E6B"
+    },
+    {
+      "title": "محافظة بلجرشي",
+      "subtitle": "تراث عريق ومنتزهات طبيعية خلابة",
+      "src": "/images/regions/al-bahah/city_baljurashi.webp",
+      "border": "#8FA1A6"
+    },
+    {
+      "title": "جبل شدا الأعلى",
+      "subtitle": "تكوينات صخرية نادرة ومزارع بن جبلي",
+      "src": "/images/regions/al-bahah/tour_shada_mtn.webp",
+      "border": "#CFA670"
+    }
+  ],
+  "cities": [
+    {
+      "name": "مدينة الباحة",
+      "subtitle": "حاضرة جبال السروات المحاطة بغابات رغدان والمدرجات الزراعية الخضراء."
+    },
+    {
+      "name": "بلجرشي",
+      "subtitle": "مدينة تاريخية عريقة تشتهر بسوق السبت الشعبي التراثي وإطلالاتها الجبلية."
+    },
+    {
+      "name": "المخواة",
+      "subtitle": "بوابة تهامة الباحة وموطن قرية ذي عين الرخامية وجبل شدا الأعلى ومزارع البن."
+    },
+    {
+      "name": "المندق",
+      "subtitle": "واحدة من أكثر محافظات السروات خضرةً، تشتهر بغابات الخلب ومناخها الجبلي المعتدل."
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Harir";
+  src: url("/fonts/Harir-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  ascent-override: 92%;
+  descent-override: 32%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: "Harir";
+  src: url("/fonts/Harir-Bold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  ascent-override: 92%;
+  descent-override: 32%;
+  line-gap-override: 0%;
+}
+
+@theme {
+  /* Core Surfaces & Ink — Burgundy & Desert Gold */
+  --color-canvas: #FEF9E6;
+  --color-elevated: #FFFDF5;
+  --color-tinted: #D6CFB3;
+  --color-burgundy: #780D39;
+  --color-burgundy-deep: #600A2E;
+  --color-burgundy-velvet: #5B082A;
+  --color-gold: #D39D55;
+  --color-dark: #5B3508;
+  --color-dark-umber: #5B3508;
+  --color-ink: #5B3508;
+  --color-ink-muted: #7B5A32;
+  --color-ink-inverse: #FEF9E6;
+  --color-border-subtle: #D6CFB3;
+  --color-border-strong: #5B3508;
+
+  /* Founding Day Accents */
+  --color-crimson: #780D39;
+  --color-terracotta: #BA7747;
+  --color-ochre: #D39D55;
+  --color-sage: #8DAD73;
+
+  /* Typography — Official Founding Day Harir */
+  --font-display: "Harir", system-ui, sans-serif;
+  --font-body: "Harir", system-ui, sans-serif;
+
+  /* Motion Grammar — GPU Compositor Only (pure ease-out) */
+  --ease-kiosk: ease-out;
+  --duration-instant: 100ms;
+  --duration-fast: 180ms;
+  --duration-base: 240ms;
+}
+
+/* Global Kiosk Hardware Safeguards */
+html,
+body {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: var(--color-canvas);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  touch-action: manipulation;
+  user-select: none;
+  -webkit-user-select: none;
+  overscroll-behavior: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Tactile Press Feedback (GPU-composited transform only) */
+.kiosk-press {
+  transition: transform var(--duration-instant) var(--ease-kiosk),
+    opacity var(--duration-fast) var(--ease-kiosk);
+}
+.kiosk-press:active {
+  transform: scale(0.97);
+}
+
+/* View Fade-In Transition (transform + opacity only) */
+@keyframes kioskEnter {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 10px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.kiosk-enter {
+  animation: kioskEnter var(--duration-base) var(--ease-kiosk) both;
+}
+
+/* Isolated Panel Containment (prevents repaint storms on map) */
+.kiosk-contain {
+  contain: layout style paint;
+}
+
+/* Hide scrollbars cleanly where custom touch/scroll choreography is used */
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Interactive Map Region Styling (crisp ivory highlight on burgundy map) */
+.saudi-region-path {
+  cursor: pointer;
+  fill: transparent;
+  transition: fill var(--duration-fast) var(--ease-kiosk);
+}
+.saudi-region-path:hover,
+.saudi-region-path:focus-visible {
+  fill: rgba(254, 249, 230, 0.14);
+  outline: none;
+}
+.saudi-region-path:active {
+  fill: rgba(254, 249, 230, 0.26);
+}
+
+/* Subtle custom scrollbar for Burgundy one-pager */
+.burgundy-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(211, 157, 85, 0.45) transparent;
+}
+.burgundy-scroll::-webkit-scrollbar {
+  width: 8px;
+}
+.burgundy-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.burgundy-scroll::-webkit-scrollbar-thumb {
+  background-color: rgba(211, 157, 85, 0.45);
+  border-radius: 999px;
+}

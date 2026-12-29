@@ -1,0 +1,204 @@
+{
+  "id": "SA08",
+  "slug": "northern-borders",
+  "history": {
+    "blocks": [
+      {
+        "heading": "درب زبيدة التاريخي",
+        "body": "يمر عبر المنطقة «درب زبيدة» الشهير، طريق الحج الكوفي التاريخي بآباره وبركه الحجرية التي خدمت الحجاج لقرون.",
+        "images": [
+          {
+            "src": "/images/regions/northern-borders/hist_darb_bw.webp",
+            "alt": "برك وآبار درب زبيدة التاريخية في رفحاء"
+          }
+        ]
+      },
+      {
+        "heading": "لينة والأسواق الشمالية العريقة",
+        "body": "احتضنت بلدة لينة التاريخية آباراً أثرية وسوقاً قديماً كان ملتقى القوافل بين نجد والعراق والشام.",
+        "images": [
+          {
+            "src": "/images/regions/northern-borders/hist_linah_bw.webp",
+            "alt": "قصر الملك عبدالعزيز التاريخي وبلدة لينة"
+          }
+        ]
+      },
+      {
+        "heading": "الانضمام للمملكة ١٩٢٢م (١٣٤٠هـ)",
+        "body": "انضمت المنطقة إلى مسيرة توحيد المملكة عام ١٩٢٢م، لتزدهر مدنها عرعر ورفحاء وطريف كحاضنة للأمن والتنمية.",
+        "images": [
+          {
+            "src": "/images/regions/northern-borders/hist_tapline_bw.webp",
+            "alt": "محطة التابلاين التاريخية في الحدود الشمالية"
+          }
+        ]
+      }
+    ],
+    "stamps": [
+      {
+        "src": "/images/regions/northern-borders/hist_darb_bw.webp",
+        "border": "#F3EDE2",
+        "rotation": -6,
+        "alt": "درب زبيدة"
+      },
+      {
+        "src": "/images/regions/northern-borders/hist_linah_bw.webp",
+        "border": "#D6C1A3",
+        "rotation": 7,
+        "alt": "لينة التاريخية"
+      },
+      {
+        "src": "/images/regions/northern-borders/hist_tapline_bw.webp",
+        "border": "#8D977E",
+        "rotation": -4,
+        "alt": "التابلاين"
+      }
+    ]
+  },
+  "present": {
+    "blocks": [
+      {
+        "heading": "مدينة وعد الشمال والتعدين",
+        "body": "تُعدّ المنطقة اليوم مركزاً صناعياً وتعدينياً عالمياً من خلال مدينة وعد الشمال لصناعة الفوسفات والطاقة.",
+        "images": [
+          {
+            "src": "/images/regions/northern-borders/pres_waad_2.webp",
+            "alt": "مدينة وعد الشمال الصناعية في طريف"
+          }
+        ]
+      },
+      {
+        "heading": "محمية الإمام تركي بن عبدالله الملكية",
+        "body": "تُعدّ من أكبر المحميات الملكية في المملكة، وتحتضن برامج طموحة لإعادة توطين المها العربي والغزلان وتنمية السياحة البيئية المستدامة.",
+        "images": [
+          {
+            "src": "/images/regions/northern-borders/reserve_ks_1.webp",
+            "alt": "المها العربي في محمية الإمام تركي بن عبدالله الملكية"
+          }
+        ]
+      },
+      {
+        "heading": "محمية حرة الحرة والطبيعة البركانية",
+        "body": "تمتد محمية حرة الحرة على هضبة بركانية فريدة تحفظ التنوع الأحيائي النادر والطيور المهاجرة والنباتات الصحراوية في أقصى الشمال.",
+        "images": [
+          {
+            "src": "/images/regions/northern-borders/reserve_harrat_3.webp",
+            "alt": "محمية حرة الحرة في الحدود الشمالية"
+          }
+        ]
+      }
+    ],
+    "stamps": [
+      {
+        "src": "/images/regions/northern-borders/pres_waad_2.webp",
+        "border": "#D6C1A3",
+        "rotation": 7,
+        "alt": "وعد الشمال"
+      },
+      {
+        "src": "/images/regions/northern-borders/reserve_ks_1.webp",
+        "border": "#B87E6B",
+        "rotation": 7,
+        "alt": "المحميات الملكية"
+      }
+    ]
+  },
+  "culture": {
+    "blocks": [
+      {
+        "heading": "السدو الشمالي الدقيق",
+        "body": "تتميز نقشة السدو في الحدود الشمالية بالمعينات الطولية الدقيقة والأشرطة المتناغمة بألوان الأحمر والأسود والأبيض.",
+        "images": [
+          {
+            "src": "/images/regions/northern-borders/cult_sadu_nb.webp",
+            "alt": "حرفة نسيج السدو الشمالي الدقيق"
+          }
+        ]
+      },
+      {
+        "heading": "الدحية والربابة وكرم البادية",
+        "body": "تحافظ المنطقة على أصالة مجالس البادية والقهوة الشمالية وفنون الدحية والهجيني والشعر النبطي.",
+        "images": [
+          {
+            "src": "/images/regions/northern-borders/cult_falconry.webp",
+            "alt": "مهرجان الصقور وتراث البادية في طريف"
+          },
+          {
+            "src": "/images/regions/northern-borders/tour_camels_real.webp",
+            "alt": "بيت الشعر وتراث الإبل في الحدود الشمالية"
+          }
+        ]
+      }
+    ],
+    "stamps": [
+      {
+        "src": "/images/regions/northern-borders/cult_sadu_nb.webp",
+        "border": "#F3EDE2",
+        "rotation": -6,
+        "alt": "السدو الشمالي"
+      },
+      {
+        "src": "/images/regions/northern-borders/cult_falconry.webp",
+        "border": "#D6C1A3",
+        "rotation": 7,
+        "alt": "الصقور وتراث البادية"
+      }
+    ]
+  },
+  "tourism": [
+    {
+      "title": "مدينة عرعر",
+      "subtitle": "عاصمة المنطقة ومركزها الثقافي والحضاري",
+      "src": "/images/regions/northern-borders/city_arar_1.webp",
+      "border": "#F3EDE2"
+    },
+    {
+      "title": "محافظة رفحاء ودرب زبيدة",
+      "subtitle": "شواهد تاريخية على طريق الحج العريق",
+      "src": "/images/regions/northern-borders/darb_1.webp",
+      "border": "#D6C1A3"
+    },
+    {
+      "title": "محافظة طريف ووعد الشمال",
+      "subtitle": "واجهة صناعية وتاريخية في أقصى الشمال",
+      "src": "/images/regions/northern-borders/pres_waad_2.webp",
+      "border": "#8D977E"
+    },
+    {
+      "title": "المحميات والسهول الشمالية",
+      "subtitle": "ربيع الشمال والفياض الطبيعية الخلابة",
+      "src": "/images/regions/northern-borders/city_rafha_1.webp",
+      "border": "#B87E6B"
+    },
+    {
+      "title": "تراث البادية والإبل",
+      "subtitle": "أصالة المجالس الشمالية وحياة الصحراء",
+      "src": "/images/regions/northern-borders/tour_camels_real.webp",
+      "border": "#8FA1A6"
+    },
+    {
+      "title": "آفاق الحدود الشمالية",
+      "subtitle": "طبيعة رحبة وسماء صافية لمحبي التخييم",
+      "src": "/images/regions/northern-borders/reserve_harrat_3.webp",
+      "border": "#CFA670"
+    }
+  ],
+  "cities": [
+    {
+      "name": "عرعر",
+      "subtitle": "عاصمة الحدود الشمالية ومركزها الإداري والثقافي على طريق الشمال الدولي."
+    },
+    {
+      "name": "رفحاء",
+      "subtitle": "محطة تاريخية بارزة على درب زبيدة للحجاج وبوابة محمية الإمام تركي بن عبدالله الملكية."
+    },
+    {
+      "name": "طريف",
+      "subtitle": "مدينة التعدين الحديثة وموطن مدينة وعد الشمال الصناعية ومحطة خط التابلاين التاريخية."
+    },
+    {
+      "name": "لينة",
+      "subtitle": "قرية تاريخية عريقة تضم أقدم أسواق الشمال وآبارها الأثرية المنحوتة في الصخر."
+    }
+  ]
+}

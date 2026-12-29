@@ -1,0 +1,248 @@
+{
+  "id": "SA01",
+  "slug": "riyadh",
+  "history": {
+    "blocks": [
+      {
+        "heading": "حجر اليمامة",
+        "body": "عُرفت الرياض قديماً باسم «حجر» التي أسّستها قبيلة بنو حنيفة، وكانت عاصمةً لإقليم اليمامة في العهدين الأموي والعباسي، ووصفها ابن بطوطة بأنها مدينة ذات أنهار وأشجار.",
+        "images": [
+          {
+            "src": "/images/regions/riyadh/hist_hajr_yamamah.webp",
+            "alt": "رسم تاريخي لواحة حجر اليمامة والرياض القديمة"
+          }
+        ]
+      },
+      {
+        "heading": "الدرعية ١٧٢٧م",
+        "body": "تأسست الدولة السعودية الأولى في الدرعية عام ١٧٢٧م، وانضمت الرياض إليها عام ١٧٧٤م، ثم اتخذها الإمام تركي بن عبدالله عاصمةً للدولة السعودية الثانية ورسّخ ابنه الإمام فيصل أركانها.",
+        "images": [
+          {
+            "src": "/images/regions/riyadh/hist_diriyah_old_bw.webp",
+            "alt": "قصر سلوى وأطلال الدرعية التاريخية"
+          }
+        ]
+      },
+      {
+        "heading": "توحيد المملكة ١٩٠٢م",
+        "body": "استردّ الملك عبدالعزيز الرياض عام ١٩٠٢م في قصر المصمك، لتنطلق منها مسيرة توحيد المملكة العربية السعودية في سبتمبر ١٩٣٢م وتتحول إلى عاصمة عصرية مزدهرة.",
+        "images": [
+          {
+            "src": "/images/regions/riyadh/hist_unification.webp",
+            "alt": "مسيرة توحيد المملكة العربية السعودية"
+          },
+          {
+            "src": "/images/regions/riyadh/hist_king_abdulaziz.webp",
+            "alt": "الملك عبدالعزيز بن عبدالرحمن آل سعود",
+            "position": "center 18%"
+          }
+        ]
+      }
+    ],
+    "stamps": [
+      {
+        "src": "/images/regions/riyadh/hist_hajr_yamamah.webp",
+        "border": "#F3EDE2",
+        "rotation": -6,
+        "alt": "حجر اليمامة"
+      },
+      {
+        "src": "/images/regions/riyadh/hist_diriyah_old_bw.webp",
+        "border": "#8D977E",
+        "rotation": 7,
+        "alt": "أطلال الدرعية القديمة"
+      },
+      {
+        "src": "/images/regions/riyadh/hist_unification.webp",
+        "border": "#D6C1A3",
+        "rotation": -4,
+        "alt": "توحيد المملكة"
+      },
+      {
+        "src": "/images/regions/riyadh/hist_diriyah_old_2.webp",
+        "border": "#8FA1A6",
+        "rotation": 7,
+        "alt": "حي الطريف القديم"
+      },
+      {
+        "src": "/images/regions/riyadh/hist_king_abdulaziz.webp",
+        "border": "#F3EDE2",
+        "rotation": -7,
+        "alt": "الملك عبدالعزيز"
+      }
+    ]
+  },
+  "present": {
+    "blocks": [
+      {
+        "heading": "عاصمة رؤية ٢٠٣٠",
+        "body": "تمثل الرياض اليوم قلب التحول الاقتصادي والثقافي في المملكة، وتجمع بين أصالة العمارة السلمانية وطموح المستقبل عبر نمو حضري متسارع.",
+        "images": [
+          {
+            "src": "/images/regions/riyadh/pres_riyadh_now.webp",
+            "alt": "أفق مدينة الرياض الحديثة",
+            "position": "center 32%"
+          }
+        ]
+      },
+      {
+        "heading": "مشاريع عالمية كبرى",
+        "body": "تحتضن العاصمة مشاريع نوعية رائدة مثل بوابة الدرعية، القدية، حديقة الملك سلمان، المسار الرياضي، مترو الرياض، ومركز الملك عبدالله المالي (كافد).",
+        "images": [
+          {
+            "src": "/images/regions/riyadh/pres_kafd_real.webp",
+            "alt": "مركز الملك عبدالله المالي (كافد)"
+          }
+        ]
+      },
+      {
+        "heading": "وجهة العالم في إكسبو ٢٠٣٠",
+        "body": "تستعد الرياض لاستقبال العالم في إكسبو الرياض ٢٠٣٠ كعاصمة عالمية للأعمال والابتكار والسياحة والثقافة في قلب الجزيرة العربية.",
+        "images": [
+          {
+            "src": "/images/regions/riyadh/pres_expo_2030.webp",
+            "alt": "إكسبو الرياض ٢٠٣٠"
+          }
+        ]
+      }
+    ],
+    "stamps": [
+      {
+        "src": "/images/regions/riyadh/pres_riyadh_now.webp",
+        "border": "#F3EDE2",
+        "rotation": -6,
+        "alt": "الرياض الحديثة"
+      },
+      {
+        "src": "/images/regions/riyadh/pres_kafd_real.webp",
+        "border": "#8D977E",
+        "rotation": 7,
+        "alt": "مركز الملك عبدالله المالي"
+      },
+      {
+        "src": "/images/regions/riyadh/pres_expo_2030.webp",
+        "border": "#D6C1A3",
+        "rotation": -4,
+        "alt": "إكسبو الرياض ٢٠٣٠"
+      }
+    ]
+  },
+  "culture": {
+    "blocks": [
+      {
+        "heading": "السدو النجدي والحرف",
+        "body": "نسيج تقليدي يدوي بزخارف هندسية أصيلة تتألف من المعينات والخطوط المتناسقة التي تعكس إرث نجد وباديتها.",
+        "images": [
+          {
+            "src": "/images/regions/riyadh/cult_sadu_najd.webp",
+            "alt": "نسيج السدو النجدي"
+          }
+        ]
+      },
+      {
+        "heading": "العرضة السعودية",
+        "body": "فن تراثي عريق يجمع الشعر النبطي والسيوف والطبول، مسجّل في قائمة التراث الثقافي غير المادي لليونسكو.",
+        "images": [
+          {
+            "src": "/images/regions/riyadh/cult_ardah_real.webp",
+            "alt": "العرضة السعودية"
+          }
+        ]
+      },
+      {
+        "heading": "الضيافة والعمارة السلمانية",
+        "body": "قهوة سعودية وتمور وكرم نجد الأصيل في رحاب عمارة سلمانية معاصرة تستلهم روح المباني الطينية النجدية.",
+        "images": [
+          {
+            "src": "/images/regions/riyadh/cult_salmani_arch.webp",
+            "alt": "العمارة السلمانية"
+          }
+        ]
+      }
+    ],
+    "stamps": [
+      {
+        "src": "/images/regions/riyadh/cult_sadu_najd.webp",
+        "border": "#F3EDE2",
+        "rotation": -6,
+        "alt": "السدو النجدي"
+      },
+      {
+        "src": "/images/regions/riyadh/cult_ardah_real.webp",
+        "border": "#8D977E",
+        "rotation": 7,
+        "alt": "العرضة السعودية"
+      },
+      {
+        "src": "/images/regions/riyadh/cult_salmani_arch.webp",
+        "border": "#D6C1A3",
+        "rotation": -4,
+        "alt": "العمارة السلمانية"
+      }
+    ]
+  },
+  "tourism": [
+    {
+      "title": "حي الطريف — الدرعية",
+      "subtitle": "موقع التراث العالمي ومهد الدولة السعودية",
+      "src": "/images/regions/riyadh/city_diriyah_turaif.webp",
+      "border": "#F3EDE2"
+    },
+    {
+      "title": "قصر المصمك",
+      "subtitle": "قلعة طينية تاريخية شاهدة على توحيد المملكة",
+      "src": "/images/regions/riyadh/tour_masmak_real.webp",
+      "border": "#D6C1A3"
+    },
+    {
+      "title": "مطل البجيري",
+      "subtitle": "وجهة ثقافية وضيافة بإطلالة تراثية",
+      "src": "/images/regions/riyadh/tour_bujairi_real.webp",
+      "border": "#8D977E"
+    },
+    {
+      "title": "حافة العالم",
+      "subtitle": "منحدرات جبال طويق وإطلالة الصحراء",
+      "src": "/images/regions/riyadh/tour_edge_world_real.webp",
+      "border": "#B87E6B"
+    },
+    {
+      "title": "قرية أشيقر التراثية",
+      "subtitle": "أزقة نجدية عريقة وبيوت طينية أصيلة",
+      "src": "/images/regions/riyadh/tour_ushaiger_real.webp",
+      "border": "#8FA1A6"
+    },
+    {
+      "title": "سوق الزل",
+      "subtitle": "سوق تراثي للسدو والمقتنيات النجدية",
+      "src": "/images/regions/riyadh/tour_souq_alzal_real.webp",
+      "border": "#CFA670"
+    }
+  ],
+  "cities": [
+    {
+      "name": "مدينة الرياض",
+      "subtitle": "عاصمة المملكة العربية السعودية والمركز السياسي والاقتصادي والثقافي الأبرز في المنطقة."
+    },
+    {
+      "name": "الدرعية",
+      "subtitle": "مهد الدولة السعودية الأولى وموطن حي الطريف المدرج في قائمة التراث العالمي لليونسكو."
+    },
+    {
+      "name": "الخرج",
+      "subtitle": "واحة زراعية خصبة تحتضن قصر الملك عبدالعزيز التاريخي وعيون السيح وبرج الخرج."
+    },
+    {
+      "name": "شقراء",
+      "subtitle": "حاضرة الوشم التاريخية بأسواقها التراثية وسورها القديم ودار السبيعي النجدية."
+    },
+    {
+      "name": "أشيقر",
+      "subtitle": "من أقدم القرى النجدية التراثية المحفوظة بأزقتها الطينية ومساجدها ومجالسها العريقة."
+    },
+    {
+      "name": "الغاط",
+      "subtitle": "بلدة تراثية في قلب سدير تشتهر بمتحف قصر الإمارة ومحمية الغاط الطبيعية."
+    }
+  ]
+}

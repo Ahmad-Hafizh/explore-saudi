@@ -1,0 +1,214 @@
+{
+  "id": "SA07",
+  "slug": "tabuk",
+  "history": {
+    "blocks": [
+      {
+        "heading": "تيماء ومدائن شعيب وطريق الحج",
+        "body": "تمتد حضارة تبوك لآلاف السنين في واحة تيماء (حيث بئر هداج التاريخي) ومدائن شعيب، وكانت محطة رئيسية على طريق الحج الشامي.",
+        "images": [
+          {
+            "src": "/images/regions/tabuk/hist_tayma_bw.webp",
+            "alt": "صخرة النصلة وآثار تيماء التاريخية"
+          }
+        ]
+      },
+      {
+        "heading": "قلعة تبوك وسكة حديد الحجاز",
+        "body": "تضم المنطقة قلعة تبوك الأثرية ومحطة سكة حديد الحجاز التاريخية التي ربطت الشمال بالمدينة المنورة.",
+        "images": [
+          {
+            "src": "/images/regions/tabuk/hist_hejaz_bw.webp",
+            "alt": "محطة سكة حديد الحجاز التاريخية في تبوك"
+          }
+        ]
+      },
+      {
+        "heading": "الانضمام للمملكة ١٩٢٦م (١٣٤٤هـ)",
+        "body": "انضمت منطقة تبوك إلى المملكة عام ١٩٢٦م لتصبح البوابة الشمالية الغربية المزدهرة للمملكة.",
+        "images": [
+          {
+            "src": "/images/regions/tabuk/hist_castle_bw.webp",
+            "alt": "قلعة تبوك الأثرية التاريخية"
+          }
+        ]
+      }
+    ],
+    "stamps": [
+      {
+        "src": "/images/regions/tabuk/hist_tayma_bw.webp",
+        "border": "#8D977E",
+        "rotation": -4,
+        "alt": "تيماء التاريخية"
+      },
+      {
+        "src": "/images/regions/tabuk/hist_hejaz_bw.webp",
+        "border": "#D6C1A3",
+        "rotation": 7,
+        "alt": "سكة حديد الحجاز"
+      },
+      {
+        "src": "/images/regions/tabuk/hist_castle_bw.webp",
+        "border": "#F3EDE2",
+        "rotation": -6,
+        "alt": "قلعة تبوك"
+      }
+    ]
+  },
+  "present": {
+    "blocks": [
+      {
+        "heading": "موطن نيوم ومشاريع البحر الأحمر",
+        "body": "تقود تبوك اليوم مستقبل السياحة والاستدامة العالمية عبر مشاريع نيوم والبحر الأحمر وأمالا.",
+        "images": [
+          {
+            "src": "/images/regions/tabuk/pres_neom.webp",
+            "alt": "مشاريع نيوم والبحر الأحمر في تبوك"
+          }
+        ]
+      },
+      {
+        "heading": "قمم جبل اللوز وثلوج الشمال",
+        "body": "تكتسي قمم جبل اللوز بالثلوج البيضاء في فصل الشتاء، لتتحول إلى وجهة موسمية فريدة تجذب الزوار من مختلف مناطق المملكة.",
+        "images": [
+          {
+            "src": "/images/regions/tabuk/lawz_1.webp",
+            "alt": "ثلوج جبل اللوز في تبوك"
+          }
+        ]
+      },
+      {
+        "heading": "جزر أملج وشواطئ البحر الأحمر",
+        "body": "تتألق أملج بأرخبيلها المرجاني ومياهها الفيروزية الصافية، لتشكّل إحدى أبرز وجهات السياحة البحرية الفاخرة ضمن مشاريع البحر الأحمر.",
+        "images": [
+          {
+            "src": "/images/regions/tabuk/umluj_islands.webp",
+            "alt": "شواطئ وجزر أملج الفيروزية على البحر الأحمر"
+          }
+        ]
+      }
+    ],
+    "stamps": [
+      {
+        "src": "/images/regions/tabuk/pres_neom.webp",
+        "border": "#F3EDE2",
+        "rotation": -6,
+        "alt": "نيوم"
+      },
+      {
+        "src": "/images/regions/tabuk/umluj_islands.webp",
+        "border": "#D6C1A3",
+        "rotation": 7,
+        "alt": "جزر أملج"
+      },
+      {
+        "src": "/images/regions/tabuk/lawz_1.webp",
+        "border": "#8D977E",
+        "rotation": -4,
+        "alt": "جبل اللوز"
+      }
+    ]
+  },
+  "culture": {
+    "blocks": [
+      {
+        "heading": "السدو الشمالي البدوي",
+        "body": "تتميز نقشة السدو في تبوك بالأشرطة المائلة القوية والمعينات المتداخلة بألوان ترابية دافئة.",
+        "images": [
+          {
+            "src": "/images/regions/tabuk/cult_sadu_tabuk.webp",
+            "alt": "حرفة نسيج السدو الشمالي في تبوك"
+          }
+        ]
+      },
+      {
+        "heading": "الدحية والتراث الشمالي",
+        "body": "تشتهر المنطقة بفن الدحية والرفيحي، وبيوت الشعر البدوية، والكرم الشمالي الأصيل والمنتجات الزراعية والزهور.",
+        "images": [
+          {
+            "src": "/images/regions/tabuk/cult_dahha_2.webp",
+            "alt": "أداء فن الدحية الشمالية التراثي"
+          }
+        ]
+      }
+    ],
+    "stamps": [
+      {
+        "src": "/images/regions/tabuk/cult_sadu_tabuk.webp",
+        "border": "#F3EDE2",
+        "rotation": -6,
+        "alt": "السدو الشمالي"
+      },
+      {
+        "src": "/images/regions/tabuk/cult_dahha_2.webp",
+        "border": "#D6C1A3",
+        "rotation": 7,
+        "alt": "الدحية الشمالية"
+      }
+    ]
+  },
+  "tourism": [
+    {
+      "title": "قلعة تبوك التاريخية",
+      "subtitle": "قلعة أثرية عريقة على طريق الحج الشامي",
+      "src": "/images/regions/tabuk/castle_2.webp",
+      "border": "#F3EDE2"
+    },
+    {
+      "title": "وادي الديسة",
+      "subtitle": "أعمدة صخرية شاهقة وعيون ماء ونخيل",
+      "src": "/images/regions/tabuk/disah_2.webp",
+      "border": "#D6C1A3"
+    },
+    {
+      "title": "واحة تيماء وبئر هداج",
+      "subtitle": "من أعرق الواحات التاريخية في الجزيرة العربية",
+      "src": "/images/regions/tabuk/tour_haddaj.webp",
+      "border": "#8D977E"
+    },
+    {
+      "title": "شواطئ وجزر أملج",
+      "subtitle": "مياه فيروزية وشعاب مرجانية ساحرة",
+      "src": "/images/regions/tabuk/umluj_islands.webp",
+      "border": "#B87E6B"
+    },
+    {
+      "title": "محطة سكة حديد الحجاز",
+      "subtitle": "معلم تاريخي يروي حكاية القطار القديم",
+      "src": "/images/regions/tabuk/hejaz_rail_real.webp",
+      "border": "#8FA1A6"
+    },
+    {
+      "title": "جبل اللوز",
+      "subtitle": "أعلى قمم تبوك وأشهر وجهات الثلوج شتاءً",
+      "src": "/images/regions/tabuk/lawz_1.webp",
+      "border": "#CFA670"
+    }
+  ],
+  "cities": [
+    {
+      "name": "مدينة تبوك",
+      "subtitle": "بوابة الشمال الغربي وموطن قلعة تبوك التاريخية ومحطة سكة حديد الحجاز."
+    },
+    {
+      "name": "تيماء",
+      "subtitle": "واحة تاريخية تضرب جذورها لآلاف السنين وموطن بئر هداج وقصر الحمراء الأثري."
+    },
+    {
+      "name": "أملج",
+      "subtitle": "جزر بكر وشواطئ فيروزية تُلقّب بمالديف السعودية وتشكّل قلب مشروع البحر الأحمر."
+    },
+    {
+      "name": "الوجه",
+      "subtitle": "مدينة ساحلية عريقة ببلدتها القديمة ذات العمارة الحجازية والرواشين المطلة على البحر."
+    },
+    {
+      "name": "ضباء",
+      "subtitle": "لؤلؤة البحر الأحمر وميناء تاريخي يضم قلعة الملك عبدالعزيز وساحلاً بحرياً نشطاً."
+    },
+    {
+      "name": "حقل",
+      "subtitle": "مدينة ساحلية على خليج العقبة تشتهر بمياهها الصافية وإطلالاتها الجبلية الفريدة."
+    }
+  ]
+}

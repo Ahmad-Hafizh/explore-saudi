@@ -1,0 +1,203 @@
+{
+  "id": "SA06",
+  "slug": "hail",
+  "history": {
+    "blocks": [
+      {
+        "heading": "فنون جبة الصخرية قبل آلاف السنين",
+        "body": "تضم حائل أقدم النقوش والفنون الصخرية البشرية في جبة والشويمس المسجلة في قائمة التراث العالمي لليونسكو.",
+        "images": [
+          {
+            "src": "/images/regions/hail/hist_jubbah_2_bw.webp",
+            "alt": "نقش العربة الصخرية في جبة"
+          },
+          {
+            "src": "/images/regions/hail/hist_jubbah_1_bw.webp",
+            "alt": "نقوش الإبل الصخرية في جبة"
+          },
+          {
+            "src": "/images/regions/hail/hist_jubbah_3_bw.webp",
+            "alt": "الفنون الصخرية الأثرية في جبة"
+          }
+        ]
+      },
+      {
+        "heading": "عروس الشمال وجبال أجا وسلمى",
+        "body": "اشتهرت حائل تاريخياً بكرم حاتم الطائي وموقعها الاستراتيجي بين جبلي أجا وسلمى على طرق القوافل الشمالية.",
+        "images": [
+          {
+            "src": "/images/regions/hail/hist_aarif_bw.webp",
+            "alt": "قلعة عيرف التاريخية وجبال أجا في حائل"
+          }
+        ]
+      },
+      {
+        "heading": "الانضمام للمملكة ١٩٢١م (١٣٤٠هـ)",
+        "body": "انضمت حائل إلى الدولة السعودية عام ١٩٢١م، وشكّلت قلاعها التاريخية كقلعة عيرف وقصر القشلة شواهد حية على تاريخها.",
+        "images": [
+          {
+            "src": "/images/regions/hail/hist_hail_1921_bw.webp",
+            "alt": "ساحة قصر برزان في حائل عند الانضمام للدولة السعودية عام ١٩٢١م",
+            "position": "center 45%"
+          },
+          {
+            "src": "/images/regions/hail/hist_qishlah_bw.webp",
+            "alt": "قصر القشلة التراثي في حائل"
+          }
+        ]
+      }
+    ],
+    "stamps": [
+      {
+        "src": "/images/regions/hail/hist_jubbah_bw.webp",
+        "border": "#8D977E",
+        "rotation": -4,
+        "alt": "نقوش جبة"
+      },
+      {
+        "src": "/images/regions/hail/hist_aarif_bw.webp",
+        "border": "#F3EDE2",
+        "rotation": -6,
+        "alt": "قلعة عيرف"
+      },
+      {
+        "src": "/images/regions/hail/hist_qishlah_bw.webp",
+        "border": "#D6C1A3",
+        "rotation": 7,
+        "alt": "قصر القشلة"
+      }
+    ]
+  },
+  "present": {
+    "blocks": [
+      {
+        "heading": "عاصمة الراليات والسياحة الجبلية",
+        "body": "تستضيف حائل سنوياً رالي حائل الدولي وفعاليات رالي داكار، وتتحول إلى وجهة عالمية لسياحة الصحراء والمغامرة.",
+        "images": [
+          {
+            "src": "/images/regions/hail/rally_2.webp",
+            "alt": "رالي حائل الدولي وداكار في صحراء حائل"
+          }
+        ]
+      },
+      {
+        "heading": "تنمية زراعية وتراثية",
+        "body": "تشهد المنطقة تطوراً في البنية التحتية والمنتزهات الجبلية والمشاريع الزراعية والسياحية.",
+        "images": [
+          {
+            "src": "/images/regions/hail/hail_city_1.webp",
+            "alt": "مدينة حائل ليلاً وإضاءة جبال أجا"
+          }
+        ]
+      }
+    ],
+    "stamps": [
+      {
+        "src": "/images/regions/hail/rally_2.webp",
+        "border": "#8D977E",
+        "rotation": -4,
+        "alt": "رالي حائل"
+      },
+      {
+        "src": "/images/regions/hail/hail_city_1.webp",
+        "border": "#F3EDE2",
+        "rotation": -6,
+        "alt": "مدينة حائل"
+      }
+    ]
+  },
+  "culture": {
+    "blocks": [
+      {
+        "heading": "السدو الحائلي بالمثلثات البارزة",
+        "body": "يتميز السدو الشمالي/النجدي في حائل بصفوف المثلثات الكبيرة المتقابلة ذات التناغم البصري اللافت.",
+        "images": [
+          {
+            "src": "/images/regions/hail/sadu_hail_2.webp",
+            "alt": "حرفة نسيج السدو الحائلي التقليدي"
+          }
+        ]
+      },
+      {
+        "heading": "الكرم الحائلي والسامري",
+        "body": "تشتهر حائل بالضيافة الاستثنائية والقهوة الشمالية، وفن العرضة والسامري الحائلي، وأطباق التمن والكبيبة الحائلية.",
+        "images": [
+          {
+            "src": "/images/regions/hail/cult_dallah_samri.webp",
+            "alt": "أمسية السامري الحائلي والضيافة الشمالية"
+          }
+        ]
+      }
+    ],
+    "stamps": [
+      {
+        "src": "/images/regions/hail/sadu_hail_2.webp",
+        "border": "#F3EDE2",
+        "rotation": -6,
+        "alt": "السدو الحائلي"
+      },
+      {
+        "src": "/images/regions/hail/cult_dallah_samri.webp",
+        "border": "#D6C1A3",
+        "rotation": 7,
+        "alt": "السامري الحائلي"
+      }
+    ]
+  },
+  "tourism": [
+    {
+      "title": "قلعة عيرف التاريخية",
+      "subtitle": "قلعة طينية مطلّة على مدينة حائل منذ قرون",
+      "src": "/images/regions/hail/aarif_3.webp",
+      "border": "#F3EDE2"
+    },
+    {
+      "title": "قصر القشلة الأثري",
+      "subtitle": "أكبر قصر طيني تراثي في قلب مدينة حائل",
+      "src": "/images/regions/hail/qishlah_1.webp",
+      "border": "#D6C1A3"
+    },
+    {
+      "title": "الفنون الصخرية في جبة (اليونسكو)",
+      "subtitle": "نقوش أثرية عمرها أكثر من ١٠ آلاف عام",
+      "src": "/images/regions/hail/jubbah_art_1.webp",
+      "border": "#8D977E"
+    },
+    {
+      "title": "جبال أجا وسلمى",
+      "subtitle": "تكوينات جرانيتية مهيبة وأودية خلابة",
+      "src": "/images/regions/hail/aja_real.webp",
+      "border": "#B87E6B"
+    },
+    {
+      "title": "مدينة حائل",
+      "subtitle": "عروس الشمال وملتقى الضيافة والتراث",
+      "src": "/images/regions/hail/hail_city_1.webp",
+      "border": "#8FA1A6"
+    },
+    {
+      "title": "صحراء النفود الكبير",
+      "subtitle": "كثبان رملية حمراء ووجهة عالمية للراليات",
+      "src": "/images/regions/hail/tour_nafud_real.webp",
+      "border": "#CFA670"
+    }
+  ],
+  "cities": [
+    {
+      "name": "مدينة حائل",
+      "subtitle": "عروس الشمال بين جبلي أجا وسلمى، موطن الكرم الحاتمي وقلاع عيرف والقشلة وبرزان."
+    },
+    {
+      "name": "جُبّة",
+      "subtitle": "بلدة تاريخية في قلب النفود الكبير تضم أحد أهم مواقع الفنون الصخرية المسجلة في اليونسكو."
+    },
+    {
+      "name": "فيد التاريخية",
+      "subtitle": "أبرز محطات درب زبيدة التاريخي للحجاج، وتضم قلعة خراش والبرك العباسية الأثرية."
+    },
+    {
+      "name": "بقعاء",
+      "subtitle": "محافظة زراعية عريقة شرق حائل تشتهر بخصوبة أراضيها وسبختها الطبيعية وتاريخها النجدي."
+    }
+  ]
+}

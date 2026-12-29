@@ -1,0 +1,214 @@
+{
+  "id": "SA04",
+  "slug": "eastern",
+  "history": {
+    "blocks": [
+      {
+        "heading": "واحة الأحساء وحضارات الخليج",
+        "body": "تُعدّ المنطقة الشرقية من أقدم مراكز الاستيطان على الخليج العربي، وموطن واحة الأحساء وقلعة تاروت وتجارة اللؤلؤ البحرية.",
+        "images": [
+          {
+            "src": "/images/regions/eastern/hist_tarout_bw.webp",
+            "alt": "قلعة تاروت الأثرية على ساحل الخليج"
+          }
+        ]
+      },
+      {
+        "heading": "الانضمام للمملكة ١٩١٣م (١٣٣١هـ)",
+        "body": "استردّ الملك عبدالعزيز الأحساء عام ١٩١٣م في محطة مفصلية فتحت للمملكة نافذتها البحرية على الخليج العربي.",
+        "images": [
+          {
+            "src": "/images/regions/eastern/u_ibrahim_2.webp",
+            "alt": "الهفوف والأحساء قديماً"
+          }
+        ]
+      },
+      {
+        "heading": "مهد الطاقة والنهضة الحديثة",
+        "body": "شهدت المنطقة اكتشاف النفط في الظهران عام ١٩٣٨م، لتقود مسيرة التنمية الاقتصادية والصناعية للمملكة.",
+        "images": [
+          {
+            "src": "/images/regions/eastern/u_dammam_no7_bw.webp",
+            "alt": "بئر الدمام رقم ٧ في الظهران عام ١٩٣٨م",
+            "position": "center 45%"
+          },
+          {
+            "src": "/images/regions/eastern/hist_oil_1939_bw.webp",
+            "alt": "الملك عبدالعزيز خلال حفل تصدير أول شحنة نفط في الظهران عام ١٩٣٩م",
+            "position": "center 20%"
+          }
+        ]
+      }
+    ],
+    "stamps": [
+      {
+        "src": "/images/regions/eastern/hist_tarout_bw.webp",
+        "border": "#D6C1A3",
+        "rotation": 7,
+        "alt": "قلعة تاروت"
+      },
+      {
+        "src": "/images/regions/eastern/u_ibrahim_2.webp",
+        "border": "#F3EDE2",
+        "rotation": -6,
+        "alt": "الهفوف قديماً"
+      },
+      {
+        "src": "/images/regions/eastern/u_dammam_no7_bw.webp",
+        "border": "#8D977E",
+        "rotation": -4,
+        "alt": "بئر الدمام رقم ٧"
+      }
+    ]
+  },
+  "present": {
+    "blocks": [
+      {
+        "heading": "عاصمة الطاقة والثقافة",
+        "body": "تجمع المنطقة بين ريادتها العالمية في الطاقة والصناعة في الجبيل والظهران، وبين الإشعاع الثقافي في مركز إثراء.",
+        "images": [
+          {
+            "src": "/images/regions/eastern/u_ithra_3.webp",
+            "alt": "مركز الملك عبدالعزيز الثقافي العالمي (إثراء) في الظهران"
+          }
+        ]
+      },
+      {
+        "heading": "واجهات الخبر والدمام والأحساء",
+        "body": "تزدهر المدن الساحلية بالواجهات البحرية الحديثة والمشاريع السياحية في واحة الأحساء المسجلة في اليونسكو.",
+        "images": [
+          {
+            "src": "/images/regions/eastern/u_khobar_2.webp",
+            "alt": "برج مياه الخبر على الخليج العربي"
+          },
+          {
+            "src": "/images/regions/eastern/u_ajdan.webp",
+            "alt": "واجهة أجدان ووك الحديثة في الخبر"
+          }
+        ]
+      }
+    ],
+    "stamps": [
+      {
+        "src": "/images/regions/eastern/u_ithra_3.webp",
+        "border": "#F3EDE2",
+        "rotation": -6,
+        "alt": "مركز إثراء"
+      },
+      {
+        "src": "/images/regions/eastern/u_khobar_2.webp",
+        "border": "#D6C1A3",
+        "rotation": 7,
+        "alt": "برج مياه الخبر"
+      },
+      {
+        "src": "/images/regions/eastern/u_ajdan.webp",
+        "border": "#8D977E",
+        "rotation": -4,
+        "alt": "أجدان ووك الخبر"
+      }
+    ]
+  },
+  "culture": {
+    "blocks": [
+      {
+        "heading": "السدو الشرقي والنخيل",
+        "body": "يشتهر السدو الشرقي بزخارف النخيل والأمشاط والرموز البيئية، إلى جانب حرف الخوص والفخار في جبل القارة.",
+        "images": [
+          {
+            "src": "/images/regions/eastern/u_alqarah_pottery.webp",
+            "alt": "مغارات وجبل القارة في الأحساء"
+          }
+        ]
+      },
+      {
+        "heading": "الفنون البحرية والكرم الشرقي",
+        "body": "تحتفي المنطقة بفنون الفجري والنهّام البحري، والمطبخ الشرقي الساحلي وتمور الخلاص الأحسائية الشهيرة.",
+        "images": [
+          {
+            "src": "/images/regions/eastern/u_maritime.webp",
+            "alt": "التراث البحري الخليجي والسفن الخشبية التقليدية"
+          }
+        ]
+      }
+    ],
+    "stamps": [
+      {
+        "src": "/images/regions/eastern/u_alqarah_pottery.webp",
+        "border": "#F3EDE2",
+        "rotation": -6,
+        "alt": "جبل القارة بالأحساء"
+      },
+      {
+        "src": "/images/regions/eastern/u_maritime.webp",
+        "border": "#D6C1A3",
+        "rotation": 7,
+        "alt": "التراث البحري الخليجي"
+      }
+    ]
+  },
+  "tourism": [
+    {
+      "title": "مركز إثراء — الظهران",
+      "subtitle": "أيقونة الثقافة والمعرفة والفنون في المملكة",
+      "src": "/images/regions/eastern/u_ithra_2.webp",
+      "border": "#F3EDE2"
+    },
+    {
+      "title": "واحة الأحساء (اليونسكو)",
+      "subtitle": "أكبر واحة نخيل طبيعية في العالم",
+      "src": "/images/regions/eastern/u_alahsa_oasis.webp",
+      "border": "#D6C1A3"
+    },
+    {
+      "title": "قصر إبراهيم التاريخي",
+      "subtitle": "قلعة تاريخية تجمع العمارة الإسلامية والعسكرية",
+      "src": "/images/regions/eastern/u_ibrahim_3.webp",
+      "border": "#8D977E"
+    },
+    {
+      "title": "قلعة تاروت الأثرية",
+      "subtitle": "من أقدم القلاع التاريخية على ساحل الخليج",
+      "src": "/images/regions/eastern/u_tarout_2.webp",
+      "border": "#B87E6B"
+    },
+    {
+      "title": "كورنيش وبرج الخبر",
+      "subtitle": "معلم ساحلي شهير وإطلالة بحرية خلابة",
+      "src": "/images/regions/eastern/u_khobar_2.webp",
+      "border": "#8FA1A6"
+    },
+    {
+      "title": "واجهة الدمام البحرية",
+      "subtitle": "حدائق وممشى بحري نابض على الخليج العربي",
+      "src": "/images/regions/eastern/u_dammam_wf.webp",
+      "border": "#CFA670"
+    }
+  ],
+  "cities": [
+    {
+      "name": "الدمام",
+      "subtitle": "حاضرة المنطقة الشرقية وواجهتها البحرية النابضة وميناء الملك عبدالعزيز الرئيسي."
+    },
+    {
+      "name": "الأحساء",
+      "subtitle": "أكبر واحة نخيل طبيعية في العالم وموقع تراث عالمي في اليونسكو يمتد تاريخه لآلاف السنين."
+    },
+    {
+      "name": "الخبر",
+      "subtitle": "مدينة ساحلية عصرية تشتهر بكورنيشها الحيوي وجسر الملك فهد الرابط بالبحرين."
+    },
+    {
+      "name": "الظهران",
+      "subtitle": "مهد صناعة الطاقة في المملكة وموطن مركز الملك عبدالعزيز الثقافي العالمي (إثراء)."
+    },
+    {
+      "name": "الجبيل",
+      "subtitle": "إحدى أكبر المدن الصناعية في العالم بواجهة بحرية حديثة ومصانع بتروكيماويات عالمية."
+    },
+    {
+      "name": "القطيف",
+      "subtitle": "واحة ساحلية ضاربة في القدم تشتهر بقلعة تاروت وتاريخ الغوص على اللؤلؤ والأسواق الشعبية."
+    }
+  ]
+}

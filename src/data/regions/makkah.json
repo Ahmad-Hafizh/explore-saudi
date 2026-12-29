@@ -1,0 +1,199 @@
+{
+  "id": "SA02",
+  "slug": "makkah",
+  "history": {
+    "blocks": [
+      {
+        "heading": "مهبط الوحي وقبلة المسلمين",
+        "body": "تحتضن منطقة مكة المكرمة المسجد الحرام والكعبة المشرفة، وتُعدّ أقدس بقاع الأرض وملتقى الحجاج والعلماء والتجارة عبر العصور.",
+        "images": [
+          {
+            "src": "/images/regions/makkah/hist_kaabah_old.webp",
+            "alt": "المسجد الحرام والكعبة المشرفة قديماً"
+          }
+        ]
+      },
+      {
+        "heading": "جدة التاريخية والطائف",
+        "body": "شكّلت جدة التاريخية (البلد) بوابة الحرمين على البحر الأحمر لقرون، فيما كانت الطائف مصيف الحجاز وملتقى سوق عكاظ الشعري العريق.",
+        "images": [
+          {
+            "src": "/images/regions/makkah/hist_albalad_bw.webp",
+            "alt": "جدة التاريخية والرواشين العريقة",
+            "position": "center 40%"
+          }
+        ]
+      },
+      {
+        "heading": "الانضمام للمملكة ١٩٢٤م (١٣٤٣هـ)",
+        "body": "دخلت مكة المكرمة والحجاز تحت راية الملك عبدالعزيز عام ١٩٢٤م، لتبدأ حقبة غير مسبوقة من الأمن وتوسعة الحرمين وخدمة ضيوف الرحمن.",
+        "images": [
+          {
+            "src": "/images/regions/makkah/hist_entering_makkah.webp",
+            "alt": "دخول مكة المكرمة ١٩٢٤م"
+          },
+          {
+            "src": "/images/regions/makkah/hist_jeddah_treaty_bw.webp",
+            "alt": "الملك عبدالعزيز مع الوفود الدبلوماسية في جدة عام ١٩٢٧م",
+            "position": "center 22%"
+          }
+        ]
+      }
+    ],
+    "stamps": [
+      {
+        "src": "/images/regions/makkah/hist_kaabah_old.webp",
+        "border": "#F3EDE2",
+        "rotation": -6,
+        "alt": "المسجد الحرام قديماً"
+      },
+      {
+        "src": "/images/regions/makkah/hist_albalad_bw.webp",
+        "border": "#D6C1A3",
+        "rotation": 7,
+        "alt": "جدة التاريخية"
+      },
+      {
+        "src": "/images/regions/makkah/hist_entering_makkah.webp",
+        "border": "#8D977E",
+        "rotation": -4,
+        "alt": "دخول مكة المكرمة"
+      }
+    ]
+  },
+  "present": {
+    "blocks": [
+      {
+        "heading": "توسعة الحرمين وخدمة الضيوف",
+        "body": "تشهد مكة المكرمة أكبر توسعة تاريخية للمسجد الحرام ومشاريع نقل حديثة كقطار الحرمين السريع لخدمة ملايين المعتمرين والحجاج.",
+        "images": [
+          {
+            "src": "/images/regions/makkah/pres_makkah.webp",
+            "alt": "توسعة المسجد الحرام وبرج الساعة ليلاً",
+            "position": "center 66%"
+          }
+        ]
+      },
+      {
+        "heading": "جدة بوابة البحر الأحمر",
+        "body": "تزدهر جدة بمشاريع رؤية ٢٠٣٠ مثل إحياء جدة التاريخية ووسط جدة والواجهات البحرية، إلى جانب مشاريع الطائف السياحية.",
+        "images": [
+          {
+            "src": "/images/regions/makkah/pres_jeddah.webp",
+            "alt": "واجهة جدة البحرية على البحر الأحمر",
+            "position": "center 52%"
+          }
+        ]
+      }
+    ],
+    "stamps": [
+      {
+        "src": "/images/regions/makkah/pres_makkah.webp",
+        "border": "#D6C1A3",
+        "rotation": 7,
+        "alt": "المسجد الحرام الحديث"
+      },
+      {
+        "src": "/images/regions/makkah/pres_jeddah.webp",
+        "border": "#F3EDE2",
+        "rotation": -6,
+        "alt": "واجهة جدة البحرية"
+      }
+    ]
+  },
+  "culture": {
+    "blocks": [
+      {
+        "heading": "النقوش الحجازية والروشان",
+        "body": "تتميز نقوشها التراثية بالأشرطة الأفقية الهادئة والمعينات المتدرجة، وتشتهر عمارتها بالرواشين الخشبية المنحوتة وحجر المنقبي.",
+        "images": [
+          {
+            "src": "/images/regions/makkah/cult_hijazi_1.webp",
+            "alt": "الرواشين الخشبية الحجازية المنحوتة",
+            "position": "center 45%"
+          }
+        ]
+      },
+      {
+        "heading": "الفنون والضيافة الحجازية",
+        "body": "تتألق المنطقة بالمجسّ الحجازي والمزمار، وموسم الورد الطائفي العطري، والمطبخ الحجازي الغني بالتوابل والأطباق الأصيلة.",
+        "images": [
+          {
+            "src": "/images/regions/makkah/taif_roses_2.webp",
+            "alt": "موسم قطاف الورد الطائفي"
+          }
+        ]
+      }
+    ],
+    "stamps": [
+      {
+        "src": "/images/regions/makkah/cult_hijazi_1.webp",
+        "border": "#F3EDE2",
+        "rotation": -6,
+        "alt": "الرواشين الحجازية"
+      },
+      {
+        "src": "/images/regions/makkah/taif_roses_2.webp",
+        "border": "#D6C1A3",
+        "rotation": 7,
+        "alt": "موسم الورد الطائفي"
+      }
+    ]
+  },
+  "tourism": [
+    {
+      "title": "المسجد الحرام",
+      "subtitle": "أقدس بقعة في الإسلام وقبلة المسلمين",
+      "src": "/images/regions/makkah/kaabah_2.webp",
+      "border": "#F3EDE2"
+    },
+    {
+      "title": "جدة التاريخية (البلد)",
+      "subtitle": "موقع تراث عالمي ببيوت الرواشين العريقة",
+      "src": "/images/regions/makkah/albalad_1.webp",
+      "border": "#D6C1A3"
+    },
+    {
+      "title": "قصر شبرا التاريخي",
+      "subtitle": "تحفة معمارية عريقة في قلب الطائف",
+      "src": "/images/regions/makkah/tour_shubra_real.webp",
+      "border": "#8D977E"
+    },
+    {
+      "title": "كورنيش جدة ونافورة الملك فهد",
+      "subtitle": "واجهة بحرية نابضة على البحر الأحمر",
+      "src": "/images/regions/makkah/pres_jeddah.webp",
+      "border": "#B87E6B"
+    },
+    {
+      "title": "جبال الهدا — الطائف",
+      "subtitle": "إطلالات جبلية خلابة وطريق الهدا المعلّق",
+      "src": "/images/regions/makkah/alhada_2.webp",
+      "border": "#8FA1A6"
+    },
+    {
+      "title": "مزارع الورد الطائفي",
+      "subtitle": "موسم الورد والعطور الطائفية الأصيلة",
+      "src": "/images/regions/makkah/taif_2.webp",
+      "border": "#CFA670"
+    }
+  ],
+  "cities": [
+    {
+      "name": "مكة المكرمة",
+      "subtitle": "أقدس بقاع الأرض وقبلة المسلمين ومهبط الوحي ومقصد الحجاج والمعتمرين من العالم."
+    },
+    {
+      "name": "جدة",
+      "subtitle": "عروس البحر الأحمر وبوابة الحرمين التاريخية وموطن جدة التاريخية المدرجة في اليونسكو."
+    },
+    {
+      "name": "الطائف",
+      "subtitle": "مصيف المملكة الأول ومدينة الورد الطائفي وسوق عكاظ والقصور الجبلية العريقة."
+    },
+    {
+      "name": "القنفذة",
+      "subtitle": "لؤلؤة ساحل تهامة الجنوبي بتاريخها البحري وجزرها البكر وشواطئها الهادئة."
+    }
+  ]
+}

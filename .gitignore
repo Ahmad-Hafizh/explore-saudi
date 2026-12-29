@@ -1,0 +1,18 @@
+# Dependencies & build output
+node_modules/
+dist/
+.astro/
+.vercel/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Local design workbooks & exports
+design/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.log
