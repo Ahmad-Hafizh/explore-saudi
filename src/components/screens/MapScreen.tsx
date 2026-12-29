@@ -51,19 +51,19 @@ export function MapScreen({ locale }: Props) {
         <div class="flex flex-col gap-2 xl:gap-3 pt-2 lg:pt-3 max-w-[360px] lg:max-w-none">
           <h1
             class="text-burgundy font-bold leading-[0.75] tracking-normal"
-            style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(3.6rem, 6.4vw, 7.2rem)' }}
+            style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(4.2rem, 7.3vw, 8.2rem)' }}
           >
             <span class="block whitespace-nowrap">{ui.mapTitleLine1}</span>
             <span class="block whitespace-nowrap">{ui.mapTitleLine2}</span>
             <span class="block whitespace-nowrap">{ui.mapTitleLine3}</span>
           </h1>
-          <p class="text-dark text-base md:text-lg xl:text-xl font-bold mt-3">
+          <p class="text-dark text-lg xl:text-[1.35rem] font-bold mt-3">
             يوم بدينا · ١١٣٩هـ / ١٧٢٧م
           </p>
-          <p class="text-ink-muted text-base md:text-lg xl:text-xl leading-[1.65] max-w-[30ch]">
+          <p class="text-ink-muted text-lg xl:text-[1.35rem] leading-[1.65] max-w-[30ch]">
             انقر على أي منطقة لاستكشاف تاريخها وحاضرها وثقافتها ومعالمها.
           </p>
-          <p class="text-dark/80 text-sm md:text-base xl:text-lg font-bold mt-1">
+          <p class="text-dark/80 text-base xl:text-lg font-bold mt-1">
             مشروع صالح الشمري وأحمد حفيظ
           </p>
         </div>
