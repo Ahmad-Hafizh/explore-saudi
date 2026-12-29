@@ -503,9 +503,9 @@ export function SaudiMap({ locale, interactive = true, ambient = false, onSelect
         </div>
       </div>
 
-      {/* Dedicated Full-Height Vertical Controls Column — Positioned Low to Align with Reach Zone */}
+      {/* Dedicated Full-Height Vertical Controls Column — Lower-Middle Reach Zone */}
       <div
-        class="pointer-events-none absolute inset-y-0 right-[30%] w-20 lg:w-24 z-30 flex items-end justify-center pb-14 lg:pb-16"
+        class="pointer-events-none absolute inset-y-0 right-[30%] w-20 lg:w-24 z-30 flex items-end justify-center pb-[18vh]"
         dir="ltr"
       >
         <div
